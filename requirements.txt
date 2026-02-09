@@ -1,0 +1,9 @@
+gymnasium[classic-control,box2d]>=1.1.1
+torch>=2.0
+matplotlib>=3.7
+numpy>=1.20
+
+# For PPO training
+stable-baselines3>=2.0.0
+sb3-contrib>=2.0.0
+tensorboard>=2.14.0

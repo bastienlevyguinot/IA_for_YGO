@@ -1,0 +1,3458 @@
+======================================================================
+DETAILED GAME ANALYSIS
+======================================================================
+Loading trained agent...
+✅ Model loaded from: models/best_dqn_embeddings.pth
+   Trained winrate: 1.0
+   Device: cpu
+======================================================================
+
+
+######################################################################
+GAME 1
+######################################################################
+
+======================================================================
+TURN 1 | PHASE: draw | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 5 cards | Deck: 35 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 35 cards | Normal summon used: False
+   Hand (5 cards):
+  [0] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [1] Mystical Elf (ATK:800/DEF:2000/LV:4)
+  [2] Gaia the Fierce Knight (ATK:2300/DEF:2100/LV:7)
+  [3] Electro-Dragonqueue (ATK:2500/DEF:1000/LV:6)
+  [4] Summoned Skull (ATK:2500/DEF:1200/LV:6)
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 1 | Agent action:
+   END PHASE (draw)
+
+🎯 Step 2 | Agent action:
+   PASS (no action)
+
+🎯 Step 3 | Agent action:
+   END PHASE (standby)
+
+🎯 Step 4 | Agent action:
+   PASS (no action)
+
+🎯 Step 5 | Agent action:
+   PASS (no action)
+
+🎯 Step 6 | Agent action:
+   PASS (no action)
+
+🎯 Step 7 | Agent action:
+   PASS (no action)
+
+🎯 Step 8 | Agent action:
+   PASS (no action)
+
+🎯 Step 9 | Agent action:
+   END PHASE (main_1)
+
+🎯 Step 10 | Agent action:
+   END PHASE (battle)
+
+🎯 Step 11 | Agent action:
+   PASS (no action)
+
+🎯 Step 12 | Agent action:
+   SET monster: Mystical Elf (face-down) from hand slot 1
+
+======================================================================
+TURN 1 | PHASE: main_2 | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 5 cards | Deck: 35 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 35 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [1] Gaia the Fierce Knight (ATK:2300/DEF:2100/LV:7)
+  [2] Electro-Dragonqueue (ATK:2500/DEF:1000/LV:6)
+  [3] Summoned Skull (ATK:2500/DEF:1200/LV:6)
+   Monster Zones:
+      [0] Mystical Elf (ATK:800/DEF:2000) [🔒 SET]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 13 | Agent action:
+   END PHASE (main_2)
+
+🎯 Step 14 | Agent action:
+   END PHASE (end)
+
+🎯 Step 15 | Agent action:
+   END PHASE (draw)
+
+🎯 Step 16 | Agent action:
+   END PHASE (standby)
+
+🎯 Step 17 | Agent action:
+   END PHASE (main_1)
+
+🎯 Step 18 | Agent action:
+   END PHASE (battle)
+
+🎯 Step 19 | Agent action:
+   END PHASE (main_2)
+
+🎯 Step 20 | Agent action:
+   END PHASE (end)
+
+🎯 Step 21 | Agent action:
+   END PHASE (draw)
+
+🎯 Step 22 | Agent action:
+   END PHASE (standby)
+
+🎯 Step 23 | Agent action:
+   SET monster: White Duston (face-down) from hand slot 5
+
+======================================================================
+TURN 5 | PHASE: main_1 | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 7 cards | Deck: 33 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 33 cards | Normal summon used: True
+   Hand (5 cards):
+  [0] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [1] Gaia the Fierce Knight (ATK:2300/DEF:2100/LV:7)
+  [2] Electro-Dragonqueue (ATK:2500/DEF:1000/LV:6)
+  [3] Summoned Skull (ATK:2500/DEF:1200/LV:6)
+  [4] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+   Monster Zones:
+      [0] Mystical Elf (ATK:800/DEF:2000) [🔒 SET]
+      [1] White Duston (ATK:0/DEF:1000) [🔒 SET]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 24 | Agent action:
+   PASS (no action)
+
+🎯 Step 25 | Agent action:
+   PASS (no action)
+
+🎯 Step 26 | Agent action:
+   END PHASE (main_1)
+
+🎯 Step 27 | Agent action:
+   END PHASE (battle)
+
+🎯 Step 28 | Agent action:
+   END PHASE (main_2)
+
+🎯 Step 29 | Agent action:
+   PASS (no action)
+
+🎯 Step 30 | Agent action:
+   END PHASE (end)
+
+🎯 Step 31 | Agent action:
+   END PHASE (draw)
+
+🎯 Step 32 | Agent action:
+   END PHASE (standby)
+
+🎯 Step 33 | Agent action:
+   PASS (no action)
+
+🎯 Step 34 | Agent action:
+   PASS (no action)
+
+🎯 Step 35 | Agent action:
+   PASS (no action)
+
+🎯 Step 36 | Agent action:
+   END PHASE (main_1)
+
+🎯 Step 37 | Agent action:
+   END PHASE (battle)
+
+🎯 Step 38 | Agent action:
+   END PHASE (main_2)
+
+🎯 Step 39 | Agent action:
+   END PHASE (end)
+
+🎯 Step 40 | Agent action:
+   END PHASE (draw)
+
+🎯 Step 41 | Agent action:
+   END PHASE (standby)
+
+🎯 Step 42 | Agent action:
+   SUMMON in DEF position: Battle Ox (DEF:1000) from hand slot 6
+
+======================================================================
+TURN 9 | PHASE: main_1 | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 9 cards | Deck: 31 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 31 cards | Normal summon used: True
+   Hand (6 cards):
+  [0] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [1] Gaia the Fierce Knight (ATK:2300/DEF:2100/LV:7)
+  [2] Electro-Dragonqueue (ATK:2500/DEF:1000/LV:6)
+  [3] Summoned Skull (ATK:2500/DEF:1200/LV:6)
+  [4] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [5] Dark Magician (ATK:2500/DEF:2100/LV:7)
+   Monster Zones:
+      [0] Mystical Elf (ATK:800/DEF:2000) [🔒 SET]
+      [1] White Duston (ATK:0/DEF:1000) [🔒 SET]
+      [2] Battle Ox (ATK:1700/DEF:1000) [🛡️ DEF]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 43 | Agent action:
+   PASS (no action)
+
+🎯 Step 44 | Agent action:
+   PASS (no action)
+
+🎯 Step 45 | Agent action:
+   PASS (no action)
+
+🎯 Step 46 | Agent action:
+   PASS (no action)
+
+🎯 Step 47 | Agent action:
+   PASS (no action)
+
+🎯 Step 48 | Agent action:
+   PASS (no action)
+
+🎯 Step 49 | Agent action:
+   PASS (no action)
+
+🎯 Step 50 | Agent action:
+   PASS (no action)
+
+🎯 Step 51 | Agent action:
+   END PHASE (main_1)
+
+🎯 Step 52 | Agent action:
+   END PHASE (battle)
+
+🎯 Step 53 | Agent action:
+   END PHASE (main_2)
+
+🎯 Step 54 | Agent action:
+   END PHASE (end)
+
+🎯 Step 55 | Agent action:
+   END PHASE (draw)
+
+🎯 Step 56 | Agent action:
+   END PHASE (standby)
+
+🎯 Step 57 | Agent action:
+   SUMMON in DEF position: Battle Ox (DEF:1000) from hand slot 6
+
+======================================================================
+TURN 11 | PHASE: main_1 | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 10 cards | Deck: 30 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 30 cards | Normal summon used: True
+   Hand (6 cards):
+  [0] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [1] Gaia the Fierce Knight (ATK:2300/DEF:2100/LV:7)
+  [2] Electro-Dragonqueue (ATK:2500/DEF:1000/LV:6)
+  [3] Summoned Skull (ATK:2500/DEF:1200/LV:6)
+  [4] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [5] Dark Magician (ATK:2500/DEF:2100/LV:7)
+   Monster Zones:
+      [0] Mystical Elf (ATK:800/DEF:2000) [🔒 SET]
+      [1] White Duston (ATK:0/DEF:1000) [🔒 SET]
+      [2] Battle Ox (ATK:1700/DEF:1000) [🛡️ DEF]
+      [3] Battle Ox (ATK:1700/DEF:1000) [🛡️ DEF]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 58 | Agent action:
+   PASS (no action)
+
+🎯 Step 59 | Agent action:
+   PASS (no action)
+
+🎯 Step 60 | Agent action:
+   PASS (no action)
+
+🎯 Step 61 | Agent action:
+   END PHASE (main_1)
+
+🎯 Step 62 | Agent action:
+   PASS (no action)
+
+🎯 Step 63 | Agent action:
+   PASS (no action)
+
+🎯 Step 64 | Agent action:
+   PASS (no action)
+
+🎯 Step 65 | Agent action:
+   PASS (no action)
+
+🎯 Step 66 | Agent action:
+   PASS (no action)
+
+🎯 Step 67 | Agent action:
+   PASS (no action)
+
+🎯 Step 68 | Agent action:
+   PASS (no action)
+
+🎯 Step 69 | Agent action:
+   END PHASE (battle)
+
+🎯 Step 70 | Agent action:
+   PASS (no action)
+
+🎯 Step 71 | Agent action:
+   END PHASE (main_2)
+
+🎯 Step 72 | Agent action:
+   END PHASE (end)
+
+🎯 Step 73 | Agent action:
+   END PHASE (draw)
+
+🎯 Step 74 | Agent action:
+   END PHASE (standby)
+
+🎯 Step 75 | Agent action:
+   SUMMON in DEF position: White Duston (DEF:1000) from hand slot 6
+
+======================================================================
+TURN 13 | PHASE: main_1 | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 11 cards | Deck: 29 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 29 cards | Normal summon used: True
+   Hand (6 cards):
+  [0] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [1] Gaia the Fierce Knight (ATK:2300/DEF:2100/LV:7)
+  [2] Electro-Dragonqueue (ATK:2500/DEF:1000/LV:6)
+  [3] Summoned Skull (ATK:2500/DEF:1200/LV:6)
+  [4] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [5] Dark Magician (ATK:2500/DEF:2100/LV:7)
+   Monster Zones:
+      [0] Mystical Elf (ATK:800/DEF:2000) [🔒 SET]
+      [1] White Duston (ATK:0/DEF:1000) [🔒 SET]
+      [2] Battle Ox (ATK:1700/DEF:1000) [🛡️ DEF]
+      [3] Battle Ox (ATK:1700/DEF:1000) [🛡️ DEF]
+      [4] White Duston (ATK:0/DEF:1000) [🛡️ DEF]
+======================================================================
+
+🎯 Step 76 | Agent action:
+   PASS (no action)
+
+🎯 Step 77 | Agent action:
+   END PHASE (main_1)
+
+🎯 Step 78 | Agent action:
+   PASS (no action)
+
+🎯 Step 79 | Agent action:
+   PASS (no action)
+
+🎯 Step 80 | Agent action:
+   PASS (no action)
+
+🎯 Step 81 | Agent action:
+   PASS (no action)
+
+🎯 Step 82 | Agent action:
+   PASS (no action)
+
+🎯 Step 83 | Agent action:
+   PASS (no action)
+
+🎯 Step 84 | Agent action:
+   PASS (no action)
+
+🎯 Step 85 | Agent action:
+   PASS (no action)
+
+🎯 Step 86 | Agent action:
+   PASS (no action)
+
+🎯 Step 87 | Agent action:
+   PASS (no action)
+
+🎯 Step 88 | Agent action:
+   PASS (no action)
+
+🎯 Step 89 | Agent action:
+   PASS (no action)
+
+🎯 Step 90 | Agent action:
+   PASS (no action)
+
+🎯 Step 91 | Agent action:
+   PASS (no action)
+
+🎯 Step 92 | Agent action:
+   PASS (no action)
+
+🎯 Step 93 | Agent action:
+   PASS (no action)
+
+🎯 Step 94 | Agent action:
+   PASS (no action)
+
+🎯 Step 95 | Agent action:
+   PASS (no action)
+
+🎯 Step 96 | Agent action:
+   PASS (no action)
+
+🎯 Step 97 | Agent action:
+   PASS (no action)
+
+🎯 Step 98 | Agent action:
+   PASS (no action)
+
+🎯 Step 99 | Agent action:
+   PASS (no action)
+
+🎯 Step 100 | Agent action:
+   PASS (no action)
+
+🎯 Step 101 | Agent action:
+   PASS (no action)
+
+🎯 Step 102 | Agent action:
+   PASS (no action)
+
+🎯 Step 103 | Agent action:
+   PASS (no action)
+
+🎯 Step 104 | Agent action:
+   PASS (no action)
+
+🎯 Step 105 | Agent action:
+   PASS (no action)
+
+🎯 Step 106 | Agent action:
+   PASS (no action)
+
+🎯 Step 107 | Agent action:
+   PASS (no action)
+
+🎯 Step 108 | Agent action:
+   PASS (no action)
+
+🎯 Step 109 | Agent action:
+   PASS (no action)
+
+🎯 Step 110 | Agent action:
+   PASS (no action)
+
+🎯 Step 111 | Agent action:
+   PASS (no action)
+
+🎯 Step 112 | Agent action:
+   PASS (no action)
+
+🎯 Step 113 | Agent action:
+   PASS (no action)
+
+🎯 Step 114 | Agent action:
+   PASS (no action)
+
+🎯 Step 115 | Agent action:
+   PASS (no action)
+
+🎯 Step 116 | Agent action:
+   PASS (no action)
+
+🎯 Step 117 | Agent action:
+   PASS (no action)
+
+🎯 Step 118 | Agent action:
+   PASS (no action)
+
+🎯 Step 119 | Agent action:
+   PASS (no action)
+
+🎯 Step 120 | Agent action:
+   PASS (no action)
+
+🎯 Step 121 | Agent action:
+   PASS (no action)
+
+🎯 Step 122 | Agent action:
+   PASS (no action)
+
+🎯 Step 123 | Agent action:
+   PASS (no action)
+
+🎯 Step 124 | Agent action:
+   PASS (no action)
+
+🎯 Step 125 | Agent action:
+   PASS (no action)
+
+🎯 Step 126 | Agent action:
+   PASS (no action)
+
+🎯 Step 127 | Agent action:
+   PASS (no action)
+
+🎯 Step 128 | Agent action:
+   PASS (no action)
+
+🎯 Step 129 | Agent action:
+   PASS (no action)
+
+🎯 Step 130 | Agent action:
+   PASS (no action)
+
+🎯 Step 131 | Agent action:
+   PASS (no action)
+
+🎯 Step 132 | Agent action:
+   PASS (no action)
+
+🎯 Step 133 | Agent action:
+   PASS (no action)
+
+🎯 Step 134 | Agent action:
+   PASS (no action)
+
+🎯 Step 135 | Agent action:
+   PASS (no action)
+
+🎯 Step 136 | Agent action:
+   PASS (no action)
+
+🎯 Step 137 | Agent action:
+   PASS (no action)
+
+🎯 Step 138 | Agent action:
+   PASS (no action)
+
+🎯 Step 139 | Agent action:
+   PASS (no action)
+
+🎯 Step 140 | Agent action:
+   PASS (no action)
+
+🎯 Step 141 | Agent action:
+   PASS (no action)
+
+🎯 Step 142 | Agent action:
+   PASS (no action)
+
+🎯 Step 143 | Agent action:
+   PASS (no action)
+
+🎯 Step 144 | Agent action:
+   PASS (no action)
+
+🎯 Step 145 | Agent action:
+   PASS (no action)
+
+🎯 Step 146 | Agent action:
+   PASS (no action)
+
+🎯 Step 147 | Agent action:
+   PASS (no action)
+
+🎯 Step 148 | Agent action:
+   PASS (no action)
+
+🎯 Step 149 | Agent action:
+   PASS (no action)
+
+🎯 Step 150 | Agent action:
+   PASS (no action)
+
+🎯 Step 151 | Agent action:
+   PASS (no action)
+
+🎯 Step 152 | Agent action:
+   PASS (no action)
+
+🎯 Step 153 | Agent action:
+   PASS (no action)
+
+🎯 Step 154 | Agent action:
+   PASS (no action)
+
+🎯 Step 155 | Agent action:
+   PASS (no action)
+
+🎯 Step 156 | Agent action:
+   PASS (no action)
+
+🎯 Step 157 | Agent action:
+   PASS (no action)
+
+🎯 Step 158 | Agent action:
+   PASS (no action)
+
+🎯 Step 159 | Agent action:
+   PASS (no action)
+
+🎯 Step 160 | Agent action:
+   PASS (no action)
+
+🎯 Step 161 | Agent action:
+   PASS (no action)
+
+🎯 Step 162 | Agent action:
+   PASS (no action)
+
+🎯 Step 163 | Agent action:
+   PASS (no action)
+
+🎯 Step 164 | Agent action:
+   END PHASE (battle)
+
+🎯 Step 165 | Agent action:
+   END PHASE (main_2)
+
+🎯 Step 166 | Agent action:
+   END PHASE (end)
+
+🎯 Step 167 | Agent action:
+   END PHASE (draw)
+
+🎯 Step 168 | Agent action:
+   END PHASE (standby)
+
+🎯 Step 169 | Agent action:
+   END PHASE (main_1)
+
+🎯 Step 170 | Agent action:
+   PASS (no action)
+
+🎯 Step 171 | Agent action:
+   PASS (no action)
+
+🎯 Step 172 | Agent action:
+   PASS (no action)
+
+🎯 Step 173 | Agent action:
+   PASS (no action)
+
+🎯 Step 174 | Agent action:
+   PASS (no action)
+
+🎯 Step 175 | Agent action:
+   PASS (no action)
+
+🎯 Step 176 | Agent action:
+   PASS (no action)
+
+🎯 Step 177 | Agent action:
+   PASS (no action)
+
+🎯 Step 178 | Agent action:
+   PASS (no action)
+
+🎯 Step 179 | Agent action:
+   PASS (no action)
+
+🎯 Step 180 | Agent action:
+   PASS (no action)
+
+🎯 Step 181 | Agent action:
+   PASS (no action)
+
+🎯 Step 182 | Agent action:
+   PASS (no action)
+
+🎯 Step 183 | Agent action:
+   PASS (no action)
+
+🎯 Step 184 | Agent action:
+   PASS (no action)
+
+🎯 Step 185 | Agent action:
+   PASS (no action)
+
+🎯 Step 186 | Agent action:
+   PASS (no action)
+
+🎯 Step 187 | Agent action:
+   PASS (no action)
+
+🎯 Step 188 | Agent action:
+   PASS (no action)
+
+🎯 Step 189 | Agent action:
+   PASS (no action)
+
+🎯 Step 190 | Agent action:
+   PASS (no action)
+
+🎯 Step 191 | Agent action:
+   PASS (no action)
+
+🎯 Step 192 | Agent action:
+   PASS (no action)
+
+🎯 Step 193 | Agent action:
+   PASS (no action)
+
+🎯 Step 194 | Agent action:
+   PASS (no action)
+
+🎯 Step 195 | Agent action:
+   PASS (no action)
+
+🎯 Step 196 | Agent action:
+   PASS (no action)
+
+🎯 Step 197 | Agent action:
+   PASS (no action)
+
+🎯 Step 198 | Agent action:
+   PASS (no action)
+
+🎯 Step 199 | Agent action:
+   PASS (no action)
+
+🎯 Step 200 | Agent action:
+   PASS (no action)
+
+🎯 Step 201 | Agent action:
+   PASS (no action)
+
+🎯 Step 202 | Agent action:
+   PASS (no action)
+
+🎯 Step 203 | Agent action:
+   PASS (no action)
+
+🎯 Step 204 | Agent action:
+   PASS (no action)
+
+🎯 Step 205 | Agent action:
+   PASS (no action)
+
+🎯 Step 206 | Agent action:
+   PASS (no action)
+
+🎯 Step 207 | Agent action:
+   PASS (no action)
+
+🎯 Step 208 | Agent action:
+   PASS (no action)
+
+🎯 Step 209 | Agent action:
+   PASS (no action)
+
+🎯 Step 210 | Agent action:
+   PASS (no action)
+
+🎯 Step 211 | Agent action:
+   PASS (no action)
+
+🎯 Step 212 | Agent action:
+   PASS (no action)
+
+🎯 Step 213 | Agent action:
+   PASS (no action)
+
+🎯 Step 214 | Agent action:
+   PASS (no action)
+
+🎯 Step 215 | Agent action:
+   PASS (no action)
+
+🎯 Step 216 | Agent action:
+   PASS (no action)
+
+🎯 Step 217 | Agent action:
+   PASS (no action)
+
+🎯 Step 218 | Agent action:
+   PASS (no action)
+
+🎯 Step 219 | Agent action:
+   PASS (no action)
+
+🎯 Step 220 | Agent action:
+   PASS (no action)
+
+🎯 Step 221 | Agent action:
+   PASS (no action)
+
+🎯 Step 222 | Agent action:
+   PASS (no action)
+
+🎯 Step 223 | Agent action:
+   PASS (no action)
+
+🎯 Step 224 | Agent action:
+   PASS (no action)
+
+🎯 Step 225 | Agent action:
+   PASS (no action)
+
+🎯 Step 226 | Agent action:
+   PASS (no action)
+
+🎯 Step 227 | Agent action:
+   PASS (no action)
+
+🎯 Step 228 | Agent action:
+   PASS (no action)
+
+🎯 Step 229 | Agent action:
+   PASS (no action)
+
+🎯 Step 230 | Agent action:
+   PASS (no action)
+
+🎯 Step 231 | Agent action:
+   PASS (no action)
+
+🎯 Step 232 | Agent action:
+   PASS (no action)
+
+🎯 Step 233 | Agent action:
+   PASS (no action)
+
+🎯 Step 234 | Agent action:
+   PASS (no action)
+
+🎯 Step 235 | Agent action:
+   PASS (no action)
+
+🎯 Step 236 | Agent action:
+   PASS (no action)
+
+🎯 Step 237 | Agent action:
+   PASS (no action)
+
+🎯 Step 238 | Agent action:
+   PASS (no action)
+
+🎯 Step 239 | Agent action:
+   PASS (no action)
+
+🎯 Step 240 | Agent action:
+   PASS (no action)
+
+🎯 Step 241 | Agent action:
+   PASS (no action)
+
+🎯 Step 242 | Agent action:
+   PASS (no action)
+
+🎯 Step 243 | Agent action:
+   PASS (no action)
+
+🎯 Step 244 | Agent action:
+   PASS (no action)
+
+🎯 Step 245 | Agent action:
+   PASS (no action)
+
+🎯 Step 246 | Agent action:
+   PASS (no action)
+
+🎯 Step 247 | Agent action:
+   PASS (no action)
+
+🎯 Step 248 | Agent action:
+   PASS (no action)
+
+🎯 Step 249 | Agent action:
+   PASS (no action)
+
+🎯 Step 250 | Agent action:
+   PASS (no action)
+
+🎯 Step 251 | Agent action:
+   PASS (no action)
+
+🎯 Step 252 | Agent action:
+   PASS (no action)
+
+🎯 Step 253 | Agent action:
+   PASS (no action)
+
+🎯 Step 254 | Agent action:
+   PASS (no action)
+
+🎯 Step 255 | Agent action:
+   PASS (no action)
+
+🎯 Step 256 | Agent action:
+   PASS (no action)
+
+🎯 Step 257 | Agent action:
+   PASS (no action)
+
+🎯 Step 258 | Agent action:
+   PASS (no action)
+
+🎯 Step 259 | Agent action:
+   PASS (no action)
+
+🎯 Step 260 | Agent action:
+   PASS (no action)
+
+🎯 Step 261 | Agent action:
+   PASS (no action)
+
+🎯 Step 262 | Agent action:
+   PASS (no action)
+
+🎯 Step 263 | Agent action:
+   PASS (no action)
+
+🎯 Step 264 | Agent action:
+   PASS (no action)
+
+🎯 Step 265 | Agent action:
+   PASS (no action)
+
+🎯 Step 266 | Agent action:
+   PASS (no action)
+
+🎯 Step 267 | Agent action:
+   PASS (no action)
+
+🎯 Step 268 | Agent action:
+   PASS (no action)
+
+🎯 Step 269 | Agent action:
+   PASS (no action)
+
+🎯 Step 270 | Agent action:
+   PASS (no action)
+
+🎯 Step 271 | Agent action:
+   PASS (no action)
+
+🎯 Step 272 | Agent action:
+   PASS (no action)
+
+🎯 Step 273 | Agent action:
+   PASS (no action)
+
+🎯 Step 274 | Agent action:
+   PASS (no action)
+
+🎯 Step 275 | Agent action:
+   PASS (no action)
+
+🎯 Step 276 | Agent action:
+   PASS (no action)
+
+🎯 Step 277 | Agent action:
+   PASS (no action)
+
+🎯 Step 278 | Agent action:
+   PASS (no action)
+
+🎯 Step 279 | Agent action:
+   PASS (no action)
+
+🎯 Step 280 | Agent action:
+   PASS (no action)
+
+🎯 Step 281 | Agent action:
+   PASS (no action)
+
+🎯 Step 282 | Agent action:
+   PASS (no action)
+
+🎯 Step 283 | Agent action:
+   PASS (no action)
+
+🎯 Step 284 | Agent action:
+   PASS (no action)
+
+🎯 Step 285 | Agent action:
+   PASS (no action)
+
+🎯 Step 286 | Agent action:
+   PASS (no action)
+
+🎯 Step 287 | Agent action:
+   PASS (no action)
+
+🎯 Step 288 | Agent action:
+   PASS (no action)
+
+🎯 Step 289 | Agent action:
+   PASS (no action)
+
+🎯 Step 290 | Agent action:
+   PASS (no action)
+
+🎯 Step 291 | Agent action:
+   PASS (no action)
+
+🎯 Step 292 | Agent action:
+   PASS (no action)
+
+🎯 Step 293 | Agent action:
+   PASS (no action)
+
+🎯 Step 294 | Agent action:
+   PASS (no action)
+
+🎯 Step 295 | Agent action:
+   PASS (no action)
+
+🎯 Step 296 | Agent action:
+   PASS (no action)
+
+🎯 Step 297 | Agent action:
+   PASS (no action)
+
+🎯 Step 298 | Agent action:
+   PASS (no action)
+
+🎯 Step 299 | Agent action:
+   PASS (no action)
+
+🎯 Step 300 | Agent action:
+   PASS (no action)
+
+🎯 Step 301 | Agent action:
+   PASS (no action)
+
+🎯 Step 302 | Agent action:
+   PASS (no action)
+
+🎯 Step 303 | Agent action:
+   PASS (no action)
+
+🎯 Step 304 | Agent action:
+   PASS (no action)
+
+🎯 Step 305 | Agent action:
+   PASS (no action)
+
+🎯 Step 306 | Agent action:
+   PASS (no action)
+
+🎯 Step 307 | Agent action:
+   PASS (no action)
+
+🎯 Step 308 | Agent action:
+   PASS (no action)
+
+🎯 Step 309 | Agent action:
+   PASS (no action)
+
+🎯 Step 310 | Agent action:
+   PASS (no action)
+
+🎯 Step 311 | Agent action:
+   PASS (no action)
+
+🎯 Step 312 | Agent action:
+   PASS (no action)
+
+🎯 Step 313 | Agent action:
+   PASS (no action)
+
+🎯 Step 314 | Agent action:
+   PASS (no action)
+
+🎯 Step 315 | Agent action:
+   PASS (no action)
+
+🎯 Step 316 | Agent action:
+   PASS (no action)
+
+🎯 Step 317 | Agent action:
+   PASS (no action)
+
+🎯 Step 318 | Agent action:
+   PASS (no action)
+
+🎯 Step 319 | Agent action:
+   PASS (no action)
+
+🎯 Step 320 | Agent action:
+   PASS (no action)
+
+🎯 Step 321 | Agent action:
+   PASS (no action)
+
+🎯 Step 322 | Agent action:
+   PASS (no action)
+
+🎯 Step 323 | Agent action:
+   PASS (no action)
+
+🎯 Step 324 | Agent action:
+   PASS (no action)
+
+🎯 Step 325 | Agent action:
+   PASS (no action)
+
+🎯 Step 326 | Agent action:
+   PASS (no action)
+
+🎯 Step 327 | Agent action:
+   PASS (no action)
+
+🎯 Step 328 | Agent action:
+   PASS (no action)
+
+🎯 Step 329 | Agent action:
+   PASS (no action)
+
+🎯 Step 330 | Agent action:
+   PASS (no action)
+
+🎯 Step 331 | Agent action:
+   PASS (no action)
+
+🎯 Step 332 | Agent action:
+   PASS (no action)
+
+🎯 Step 333 | Agent action:
+   PASS (no action)
+
+🎯 Step 334 | Agent action:
+   PASS (no action)
+
+🎯 Step 335 | Agent action:
+   PASS (no action)
+
+🎯 Step 336 | Agent action:
+   PASS (no action)
+
+🎯 Step 337 | Agent action:
+   PASS (no action)
+
+🎯 Step 338 | Agent action:
+   PASS (no action)
+
+🎯 Step 339 | Agent action:
+   PASS (no action)
+
+🎯 Step 340 | Agent action:
+   PASS (no action)
+
+🎯 Step 341 | Agent action:
+   PASS (no action)
+
+🎯 Step 342 | Agent action:
+   PASS (no action)
+
+🎯 Step 343 | Agent action:
+   PASS (no action)
+
+🎯 Step 344 | Agent action:
+   PASS (no action)
+
+🎯 Step 345 | Agent action:
+   PASS (no action)
+
+🎯 Step 346 | Agent action:
+   PASS (no action)
+
+🎯 Step 347 | Agent action:
+   PASS (no action)
+
+🎯 Step 348 | Agent action:
+   PASS (no action)
+
+🎯 Step 349 | Agent action:
+   PASS (no action)
+
+🎯 Step 350 | Agent action:
+   PASS (no action)
+
+🎯 Step 351 | Agent action:
+   PASS (no action)
+
+🎯 Step 352 | Agent action:
+   PASS (no action)
+
+🎯 Step 353 | Agent action:
+   PASS (no action)
+
+🎯 Step 354 | Agent action:
+   PASS (no action)
+
+🎯 Step 355 | Agent action:
+   PASS (no action)
+
+🎯 Step 356 | Agent action:
+   PASS (no action)
+
+🎯 Step 357 | Agent action:
+   PASS (no action)
+
+🎯 Step 358 | Agent action:
+   PASS (no action)
+
+🎯 Step 359 | Agent action:
+   PASS (no action)
+
+🎯 Step 360 | Agent action:
+   PASS (no action)
+
+🎯 Step 361 | Agent action:
+   PASS (no action)
+
+🎯 Step 362 | Agent action:
+   PASS (no action)
+
+🎯 Step 363 | Agent action:
+   PASS (no action)
+
+🎯 Step 364 | Agent action:
+   PASS (no action)
+
+🎯 Step 365 | Agent action:
+   PASS (no action)
+
+🎯 Step 366 | Agent action:
+   PASS (no action)
+
+🎯 Step 367 | Agent action:
+   PASS (no action)
+
+🎯 Step 368 | Agent action:
+   PASS (no action)
+
+🎯 Step 369 | Agent action:
+   PASS (no action)
+
+🎯 Step 370 | Agent action:
+   PASS (no action)
+
+🎯 Step 371 | Agent action:
+   PASS (no action)
+
+🎯 Step 372 | Agent action:
+   PASS (no action)
+
+🎯 Step 373 | Agent action:
+   PASS (no action)
+
+🎯 Step 374 | Agent action:
+   PASS (no action)
+
+🎯 Step 375 | Agent action:
+   PASS (no action)
+
+🎯 Step 376 | Agent action:
+   PASS (no action)
+
+🎯 Step 377 | Agent action:
+   PASS (no action)
+
+🎯 Step 378 | Agent action:
+   PASS (no action)
+
+🎯 Step 379 | Agent action:
+   PASS (no action)
+
+🎯 Step 380 | Agent action:
+   PASS (no action)
+
+🎯 Step 381 | Agent action:
+   PASS (no action)
+
+🎯 Step 382 | Agent action:
+   PASS (no action)
+
+🎯 Step 383 | Agent action:
+   PASS (no action)
+
+🎯 Step 384 | Agent action:
+   PASS (no action)
+
+🎯 Step 385 | Agent action:
+   PASS (no action)
+
+🎯 Step 386 | Agent action:
+   PASS (no action)
+
+🎯 Step 387 | Agent action:
+   PASS (no action)
+
+🎯 Step 388 | Agent action:
+   PASS (no action)
+
+🎯 Step 389 | Agent action:
+   PASS (no action)
+
+🎯 Step 390 | Agent action:
+   PASS (no action)
+
+🎯 Step 391 | Agent action:
+   PASS (no action)
+
+🎯 Step 392 | Agent action:
+   PASS (no action)
+
+🎯 Step 393 | Agent action:
+   PASS (no action)
+
+🎯 Step 394 | Agent action:
+   PASS (no action)
+
+🎯 Step 395 | Agent action:
+   PASS (no action)
+
+🎯 Step 396 | Agent action:
+   PASS (no action)
+
+🎯 Step 397 | Agent action:
+   PASS (no action)
+
+🎯 Step 398 | Agent action:
+   PASS (no action)
+
+🎯 Step 399 | Agent action:
+   PASS (no action)
+
+🎯 Step 400 | Agent action:
+   PASS (no action)
+
+🎯 Step 401 | Agent action:
+   PASS (no action)
+
+🎯 Step 402 | Agent action:
+   PASS (no action)
+
+🎯 Step 403 | Agent action:
+   PASS (no action)
+
+🎯 Step 404 | Agent action:
+   PASS (no action)
+
+🎯 Step 405 | Agent action:
+   PASS (no action)
+
+🎯 Step 406 | Agent action:
+   PASS (no action)
+
+🎯 Step 407 | Agent action:
+   PASS (no action)
+
+🎯 Step 408 | Agent action:
+   PASS (no action)
+
+🎯 Step 409 | Agent action:
+   PASS (no action)
+
+🎯 Step 410 | Agent action:
+   PASS (no action)
+
+🎯 Step 411 | Agent action:
+   PASS (no action)
+
+🎯 Step 412 | Agent action:
+   PASS (no action)
+
+🎯 Step 413 | Agent action:
+   PASS (no action)
+
+🎯 Step 414 | Agent action:
+   PASS (no action)
+
+🎯 Step 415 | Agent action:
+   PASS (no action)
+
+🎯 Step 416 | Agent action:
+   PASS (no action)
+
+🎯 Step 417 | Agent action:
+   PASS (no action)
+
+🎯 Step 418 | Agent action:
+   PASS (no action)
+
+🎯 Step 419 | Agent action:
+   PASS (no action)
+
+🎯 Step 420 | Agent action:
+   PASS (no action)
+
+🎯 Step 421 | Agent action:
+   PASS (no action)
+
+🎯 Step 422 | Agent action:
+   PASS (no action)
+
+🎯 Step 423 | Agent action:
+   PASS (no action)
+
+🎯 Step 424 | Agent action:
+   PASS (no action)
+
+🎯 Step 425 | Agent action:
+   PASS (no action)
+
+🎯 Step 426 | Agent action:
+   PASS (no action)
+
+🎯 Step 427 | Agent action:
+   PASS (no action)
+
+🎯 Step 428 | Agent action:
+   PASS (no action)
+
+🎯 Step 429 | Agent action:
+   PASS (no action)
+
+🎯 Step 430 | Agent action:
+   PASS (no action)
+
+🎯 Step 431 | Agent action:
+   PASS (no action)
+
+🎯 Step 432 | Agent action:
+   PASS (no action)
+
+🎯 Step 433 | Agent action:
+   PASS (no action)
+
+🎯 Step 434 | Agent action:
+   PASS (no action)
+
+🎯 Step 435 | Agent action:
+   PASS (no action)
+
+🎯 Step 436 | Agent action:
+   PASS (no action)
+
+🎯 Step 437 | Agent action:
+   PASS (no action)
+
+🎯 Step 438 | Agent action:
+   PASS (no action)
+
+🎯 Step 439 | Agent action:
+   PASS (no action)
+
+🎯 Step 440 | Agent action:
+   PASS (no action)
+
+🎯 Step 441 | Agent action:
+   PASS (no action)
+
+🎯 Step 442 | Agent action:
+   PASS (no action)
+
+🎯 Step 443 | Agent action:
+   PASS (no action)
+
+🎯 Step 444 | Agent action:
+   PASS (no action)
+
+🎯 Step 445 | Agent action:
+   PASS (no action)
+
+🎯 Step 446 | Agent action:
+   PASS (no action)
+
+🎯 Step 447 | Agent action:
+   PASS (no action)
+
+🎯 Step 448 | Agent action:
+   PASS (no action)
+
+🎯 Step 449 | Agent action:
+   PASS (no action)
+
+🎯 Step 450 | Agent action:
+   PASS (no action)
+
+🎯 Step 451 | Agent action:
+   PASS (no action)
+
+🎯 Step 452 | Agent action:
+   PASS (no action)
+
+🎯 Step 453 | Agent action:
+   PASS (no action)
+
+🎯 Step 454 | Agent action:
+   PASS (no action)
+
+🎯 Step 455 | Agent action:
+   PASS (no action)
+
+🎯 Step 456 | Agent action:
+   PASS (no action)
+
+🎯 Step 457 | Agent action:
+   PASS (no action)
+
+🎯 Step 458 | Agent action:
+   PASS (no action)
+
+🎯 Step 459 | Agent action:
+   PASS (no action)
+
+🎯 Step 460 | Agent action:
+   PASS (no action)
+
+🎯 Step 461 | Agent action:
+   PASS (no action)
+
+🎯 Step 462 | Agent action:
+   PASS (no action)
+
+🎯 Step 463 | Agent action:
+   PASS (no action)
+
+🎯 Step 464 | Agent action:
+   PASS (no action)
+
+🎯 Step 465 | Agent action:
+   PASS (no action)
+
+🎯 Step 466 | Agent action:
+   PASS (no action)
+
+🎯 Step 467 | Agent action:
+   PASS (no action)
+
+🎯 Step 468 | Agent action:
+   PASS (no action)
+
+🎯 Step 469 | Agent action:
+   PASS (no action)
+
+🎯 Step 470 | Agent action:
+   PASS (no action)
+
+🎯 Step 471 | Agent action:
+   PASS (no action)
+
+🎯 Step 472 | Agent action:
+   PASS (no action)
+
+🎯 Step 473 | Agent action:
+   PASS (no action)
+
+🎯 Step 474 | Agent action:
+   PASS (no action)
+
+🎯 Step 475 | Agent action:
+   PASS (no action)
+
+🎯 Step 476 | Agent action:
+   PASS (no action)
+
+🎯 Step 477 | Agent action:
+   PASS (no action)
+
+🎯 Step 478 | Agent action:
+   PASS (no action)
+
+🎯 Step 479 | Agent action:
+   PASS (no action)
+
+🎯 Step 480 | Agent action:
+   PASS (no action)
+
+🎯 Step 481 | Agent action:
+   PASS (no action)
+
+🎯 Step 482 | Agent action:
+   PASS (no action)
+
+🎯 Step 483 | Agent action:
+   PASS (no action)
+
+🎯 Step 484 | Agent action:
+   PASS (no action)
+
+🎯 Step 485 | Agent action:
+   PASS (no action)
+
+🎯 Step 486 | Agent action:
+   PASS (no action)
+
+🎯 Step 487 | Agent action:
+   PASS (no action)
+
+🎯 Step 488 | Agent action:
+   PASS (no action)
+
+🎯 Step 489 | Agent action:
+   PASS (no action)
+
+🎯 Step 490 | Agent action:
+   PASS (no action)
+
+🎯 Step 491 | Agent action:
+   PASS (no action)
+
+🎯 Step 492 | Agent action:
+   PASS (no action)
+
+🎯 Step 493 | Agent action:
+   PASS (no action)
+
+🎯 Step 494 | Agent action:
+   PASS (no action)
+
+🎯 Step 495 | Agent action:
+   PASS (no action)
+
+🎯 Step 496 | Agent action:
+   PASS (no action)
+
+🎯 Step 497 | Agent action:
+   PASS (no action)
+
+🎯 Step 498 | Agent action:
+   PASS (no action)
+
+🎯 Step 499 | Agent action:
+   PASS (no action)
+
+🎯 Step 500 | Agent action:
+   PASS (no action)
+
+======================================================================
+GAME 1 RESULT: 💀 DEFEAT
+======================================================================
+Final LP: Agent 8000 vs Opponent 8000
+Margin: +0 LP
+
+======================================================================
+GAME STATISTICS
+======================================================================
+Total steps: 500
+Total reward: 22.95
+Turns survived: 15
+
+Actions taken:
+  - pass: 450
+  - end_phase: 45
+  - summon_def: 3
+  - set_monster: 2
+
+Combat stats:
+  - Monsters summoned: 3
+  - Attacks made: 0
+  - Max monsters on field: 5
+  - Damage dealt: 0
+  - Damage taken: 0
+======================================================================
+
+
+######################################################################
+GAME 2
+######################################################################
+
+======================================================================
+TURN 1 | PHASE: draw | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 5 cards | Deck: 35 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 35 cards | Normal summon used: False
+   Hand (5 cards):
+  [0] Electro-Dragonqueue (ATK:2500/DEF:1000/LV:6)
+  [1] Silver Fang (ATK:1200/DEF:800/LV:3)
+  [2] Battle Ox (ATK:1700/DEF:1000/LV:4)
+  [3] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [4] Witty Phantom (ATK:1400/DEF:1300/LV:4)
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 1 | Agent action:
+   END PHASE (draw)
+
+🎯 Step 2 | Agent action:
+   END PHASE (standby)
+
+🎯 Step 3 | Agent action:
+   SUMMON in ATK position: Battle Ox (ATK:1700) from hand slot 2
+
+======================================================================
+TURN 1 | PHASE: main_1 | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 5 cards | Deck: 35 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 35 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Electro-Dragonqueue (ATK:2500/DEF:1000/LV:6)
+  [1] Silver Fang (ATK:1200/DEF:800/LV:3)
+  [2] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [3] Witty Phantom (ATK:1400/DEF:1300/LV:4)
+   Monster Zones:
+      [0] Battle Ox (ATK:1700/DEF:1000) [⚔️ ATK]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 4 | Agent action:
+   END PHASE (main_1)
+
+🎯 Step 5 | Agent action:
+   END PHASE (battle)
+
+🎯 Step 6 | Agent action:
+   END PHASE (main_2)
+
+🎯 Step 7 | Agent action:
+   END PHASE (end)
+
+🎯 Step 8 | Agent action:
+   END PHASE (draw)
+
+🎯 Step 9 | Agent action:
+   END PHASE (standby)
+
+🎯 Step 10 | Agent action:
+   SUMMON in ATK position: Witty Phantom (ATK:1400) from hand slot 3
+
+======================================================================
+TURN 3 | PHASE: main_1 | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Electro-Dragonqueue (ATK:2500/DEF:1000/LV:6)
+  [1] Silver Fang (ATK:1200/DEF:800/LV:3)
+  [2] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [3] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+   Monster Zones:
+      [0] Battle Ox (ATK:1700/DEF:1000) [⚔️ ATK]
+      [1] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 11 | Agent action:
+   END PHASE (main_1)
+
+🎯 Step 12 | Agent action:
+   DIRECT ATTACK: Battle Ox (ATK:1700) → Opponent LP (8000 → 6300)
+   💥 Dealt 1700 damage! (Opp LP: 8000 → 6300)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 6300
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Electro-Dragonqueue (ATK:2500/DEF:1000/LV:6)
+  [1] Silver Fang (ATK:1200/DEF:800/LV:3)
+  [2] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [3] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+   Monster Zones:
+      [0] Battle Ox (ATK:1700/DEF:1000) [⚔️ ATK]
+      [1] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 13 | Agent action:
+   DIRECT ATTACK: Battle Ox (ATK:1700) → Opponent LP (6300 → 4600)
+   💥 Dealt 1700 damage! (Opp LP: 6300 → 4600)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 4600
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Electro-Dragonqueue (ATK:2500/DEF:1000/LV:6)
+  [1] Silver Fang (ATK:1200/DEF:800/LV:3)
+  [2] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [3] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+   Monster Zones:
+      [0] Battle Ox (ATK:1700/DEF:1000) [⚔️ ATK]
+      [1] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 14 | Agent action:
+   DIRECT ATTACK: Witty Phantom (ATK:1400) → Opponent LP (4600 → 3200)
+   💥 Dealt 1400 damage! (Opp LP: 4600 → 3200)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 3200
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Electro-Dragonqueue (ATK:2500/DEF:1000/LV:6)
+  [1] Silver Fang (ATK:1200/DEF:800/LV:3)
+  [2] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [3] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+   Monster Zones:
+      [0] Battle Ox (ATK:1700/DEF:1000) [⚔️ ATK]
+      [1] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 15 | Agent action:
+   DIRECT ATTACK: Witty Phantom (ATK:1400) → Opponent LP (3200 → 1800)
+   💥 Dealt 1400 damage! (Opp LP: 3200 → 1800)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 1800
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Electro-Dragonqueue (ATK:2500/DEF:1000/LV:6)
+  [1] Silver Fang (ATK:1200/DEF:800/LV:3)
+  [2] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [3] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+   Monster Zones:
+      [0] Battle Ox (ATK:1700/DEF:1000) [⚔️ ATK]
+      [1] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 16 | Agent action:
+   DIRECT ATTACK: Witty Phantom (ATK:1400) → Opponent LP (1800 → 400)
+   💥 Dealt 1400 damage! (Opp LP: 1800 → 400)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 400
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Electro-Dragonqueue (ATK:2500/DEF:1000/LV:6)
+  [1] Silver Fang (ATK:1200/DEF:800/LV:3)
+  [2] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [3] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+   Monster Zones:
+      [0] Battle Ox (ATK:1700/DEF:1000) [⚔️ ATK]
+      [1] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 17 | Agent action:
+   DIRECT ATTACK: Witty Phantom (ATK:1400) → Opponent LP (400 → -1000)
+   💥 Dealt 400 damage! (Opp LP: 400 → 0)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 0
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Electro-Dragonqueue (ATK:2500/DEF:1000/LV:6)
+  [1] Silver Fang (ATK:1200/DEF:800/LV:3)
+  [2] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [3] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+   Monster Zones:
+      [0] Battle Ox (ATK:1700/DEF:1000) [⚔️ ATK]
+      [1] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+======================================================================
+GAME 2 RESULT: 🏆 VICTORY
+======================================================================
+Final LP: Agent 8000 vs Opponent 0
+Margin: +8000 LP
+
+======================================================================
+GAME STATISTICS
+======================================================================
+Total steps: 17
+Total reward: 6.12
+Turns survived: 3
+
+Actions taken:
+  - end_phase: 9
+  - attack_direct: 6
+  - summon_atk: 2
+
+Combat stats:
+  - Monsters summoned: 2
+  - Attacks made: 6
+  - Max monsters on field: 2
+  - Damage dealt: 8000
+  - Damage taken: 0
+======================================================================
+
+
+######################################################################
+GAME 3
+######################################################################
+
+======================================================================
+TURN 1 | PHASE: draw | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 5 cards | Deck: 35 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 35 cards | Normal summon used: False
+   Hand (5 cards):
+  [0] Mystical Elf (ATK:800/DEF:2000/LV:4)
+  [1] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [2] Ansatsu (ATK:1700/DEF:1200/LV:5)
+  [3] Koumori Dragon (ATK:1500/DEF:1200/LV:4)
+  [4] Witty Phantom (ATK:1400/DEF:1300/LV:4)
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 1 | Agent action:
+   END PHASE (draw)
+
+🎯 Step 2 | Agent action:
+   END PHASE (standby)
+
+🎯 Step 3 | Agent action:
+   SUMMON in ATK position: Witty Phantom (ATK:1400) from hand slot 4
+
+======================================================================
+TURN 1 | PHASE: main_1 | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 5 cards | Deck: 35 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 35 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Mystical Elf (ATK:800/DEF:2000/LV:4)
+  [1] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [2] Ansatsu (ATK:1700/DEF:1200/LV:5)
+  [3] Koumori Dragon (ATK:1500/DEF:1200/LV:4)
+   Monster Zones:
+      [0] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 4 | Agent action:
+   END PHASE (main_1)
+
+🎯 Step 5 | Agent action:
+   END PHASE (battle)
+
+🎯 Step 6 | Agent action:
+   END PHASE (main_2)
+
+🎯 Step 7 | Agent action:
+   END PHASE (end)
+
+🎯 Step 8 | Agent action:
+   END PHASE (draw)
+
+🎯 Step 9 | Agent action:
+   END PHASE (standby)
+
+🎯 Step 10 | Agent action:
+   SUMMON in ATK position: Witty Phantom (ATK:1400) from hand slot 4
+
+======================================================================
+TURN 3 | PHASE: main_1 | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Mystical Elf (ATK:800/DEF:2000/LV:4)
+  [1] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [2] Ansatsu (ATK:1700/DEF:1200/LV:5)
+  [3] Koumori Dragon (ATK:1500/DEF:1200/LV:4)
+   Monster Zones:
+      [0] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [1] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 11 | Agent action:
+   END PHASE (main_1)
+
+🎯 Step 12 | Agent action:
+   DIRECT ATTACK: Witty Phantom (ATK:1400) → Opponent LP (8000 → 6600)
+   💥 Dealt 1400 damage! (Opp LP: 8000 → 6600)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 6600
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Mystical Elf (ATK:800/DEF:2000/LV:4)
+  [1] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [2] Ansatsu (ATK:1700/DEF:1200/LV:5)
+  [3] Koumori Dragon (ATK:1500/DEF:1200/LV:4)
+   Monster Zones:
+      [0] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [1] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 13 | Agent action:
+   DIRECT ATTACK: Witty Phantom (ATK:1400) → Opponent LP (6600 → 5200)
+   💥 Dealt 1400 damage! (Opp LP: 6600 → 5200)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 5200
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Mystical Elf (ATK:800/DEF:2000/LV:4)
+  [1] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [2] Ansatsu (ATK:1700/DEF:1200/LV:5)
+  [3] Koumori Dragon (ATK:1500/DEF:1200/LV:4)
+   Monster Zones:
+      [0] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [1] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 14 | Agent action:
+   DIRECT ATTACK: Witty Phantom (ATK:1400) → Opponent LP (5200 → 3800)
+   💥 Dealt 1400 damage! (Opp LP: 5200 → 3800)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 3800
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Mystical Elf (ATK:800/DEF:2000/LV:4)
+  [1] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [2] Ansatsu (ATK:1700/DEF:1200/LV:5)
+  [3] Koumori Dragon (ATK:1500/DEF:1200/LV:4)
+   Monster Zones:
+      [0] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [1] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 15 | Agent action:
+   DIRECT ATTACK: Witty Phantom (ATK:1400) → Opponent LP (3800 → 2400)
+   💥 Dealt 1400 damage! (Opp LP: 3800 → 2400)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 2400
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Mystical Elf (ATK:800/DEF:2000/LV:4)
+  [1] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [2] Ansatsu (ATK:1700/DEF:1200/LV:5)
+  [3] Koumori Dragon (ATK:1500/DEF:1200/LV:4)
+   Monster Zones:
+      [0] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [1] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 16 | Agent action:
+   DIRECT ATTACK: Witty Phantom (ATK:1400) → Opponent LP (2400 → 1000)
+   💥 Dealt 1400 damage! (Opp LP: 2400 → 1000)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 1000
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Mystical Elf (ATK:800/DEF:2000/LV:4)
+  [1] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [2] Ansatsu (ATK:1700/DEF:1200/LV:5)
+  [3] Koumori Dragon (ATK:1500/DEF:1200/LV:4)
+   Monster Zones:
+      [0] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [1] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 17 | Agent action:
+   DIRECT ATTACK: Witty Phantom (ATK:1400) → Opponent LP (1000 → -400)
+   💥 Dealt 1000 damage! (Opp LP: 1000 → 0)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 0
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Mystical Elf (ATK:800/DEF:2000/LV:4)
+  [1] Curse of Dragon (ATK:2000/DEF:1500/LV:5)
+  [2] Ansatsu (ATK:1700/DEF:1200/LV:5)
+  [3] Koumori Dragon (ATK:1500/DEF:1200/LV:4)
+   Monster Zones:
+      [0] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [1] Witty Phantom (ATK:1400/DEF:1300) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+======================================================================
+GAME 3 RESULT: 🏆 VICTORY
+======================================================================
+Final LP: Agent 8000 vs Opponent 0
+Margin: +8000 LP
+
+======================================================================
+GAME STATISTICS
+======================================================================
+Total steps: 17
+Total reward: 5.63
+Turns survived: 3
+
+Actions taken:
+  - end_phase: 9
+  - attack_direct: 6
+  - summon_atk: 2
+
+Combat stats:
+  - Monsters summoned: 2
+  - Attacks made: 6
+  - Max monsters on field: 2
+  - Damage dealt: 8000
+  - Damage taken: 0
+======================================================================
+
+
+######################################################################
+GAME 4
+######################################################################
+
+======================================================================
+TURN 1 | PHASE: draw | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 5 cards | Deck: 35 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 35 cards | Normal summon used: False
+   Hand (5 cards):
+  [0] Petit D (ATK:1100/DEF:700/LV:3)
+  [1] Crane Invoqué (ATK:2500/DEF:1200/LV:6)
+  [2] White Duston (ATK:0/DEF:1000/LV:1)
+  [3] Rogue Doll (ATK:1600/DEF:1000/LV:4)
+  [4] Aix Raider (ATK:1700/DEF:1150/LV:4)
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 1 | Agent action:
+   END PHASE (draw)
+
+🎯 Step 2 | Agent action:
+   END PHASE (standby)
+
+🎯 Step 3 | Agent action:
+   SUMMON in ATK position: White Duston (ATK:0) from hand slot 2
+
+======================================================================
+TURN 1 | PHASE: main_1 | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 5 cards | Deck: 35 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 35 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Petit D (ATK:1100/DEF:700/LV:3)
+  [1] Crane Invoqué (ATK:2500/DEF:1200/LV:6)
+  [2] Rogue Doll (ATK:1600/DEF:1000/LV:4)
+  [3] Aix Raider (ATK:1700/DEF:1150/LV:4)
+   Monster Zones:
+      [0] White Duston (ATK:0/DEF:1000) [⚔️ ATK]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 4 | Agent action:
+   END PHASE (main_1)
+
+🎯 Step 5 | Agent action:
+   PASS (no action)
+
+🎯 Step 6 | Agent action:
+   END PHASE (battle)
+
+🎯 Step 7 | Agent action:
+   END PHASE (main_2)
+
+🎯 Step 8 | Agent action:
+   END PHASE (end)
+
+🎯 Step 9 | Agent action:
+   END PHASE (draw)
+
+🎯 Step 10 | Agent action:
+   END PHASE (standby)
+
+🎯 Step 11 | Agent action:
+   SUMMON in ATK position: Petit D (ATK:1100) from hand slot 0
+
+======================================================================
+TURN 3 | PHASE: main_1 | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Crane Invoqué (ATK:2500/DEF:1200/LV:6)
+  [1] Rogue Doll (ATK:1600/DEF:1000/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] White Duston (ATK:0/DEF:1000) [⚔️ ATK]
+      [1] Petit D (ATK:1100/DEF:700) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 12 | Agent action:
+   END PHASE (main_1)
+
+🎯 Step 13 | Agent action:
+   DIRECT ATTACK: White Duston (ATK:0) → Opponent LP (8000 → 8000)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Crane Invoqué (ATK:2500/DEF:1200/LV:6)
+  [1] Rogue Doll (ATK:1600/DEF:1000/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] White Duston (ATK:0/DEF:1000) [⚔️ ATK]
+      [1] Petit D (ATK:1100/DEF:700) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 14 | Agent action:
+   DIRECT ATTACK: White Duston (ATK:0) → Opponent LP (8000 → 8000)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Crane Invoqué (ATK:2500/DEF:1200/LV:6)
+  [1] Rogue Doll (ATK:1600/DEF:1000/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] White Duston (ATK:0/DEF:1000) [⚔️ ATK]
+      [1] Petit D (ATK:1100/DEF:700) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 15 | Agent action:
+   DIRECT ATTACK: White Duston (ATK:0) → Opponent LP (8000 → 8000)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Crane Invoqué (ATK:2500/DEF:1200/LV:6)
+  [1] Rogue Doll (ATK:1600/DEF:1000/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] White Duston (ATK:0/DEF:1000) [⚔️ ATK]
+      [1] Petit D (ATK:1100/DEF:700) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 16 | Agent action:
+   DIRECT ATTACK: Petit D (ATK:1100) → Opponent LP (8000 → 6900)
+   💥 Dealt 1100 damage! (Opp LP: 8000 → 6900)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 6900
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Crane Invoqué (ATK:2500/DEF:1200/LV:6)
+  [1] Rogue Doll (ATK:1600/DEF:1000/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] White Duston (ATK:0/DEF:1000) [⚔️ ATK]
+      [1] Petit D (ATK:1100/DEF:700) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 17 | Agent action:
+   DIRECT ATTACK: Petit D (ATK:1100) → Opponent LP (6900 → 5800)
+   💥 Dealt 1100 damage! (Opp LP: 6900 → 5800)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 5800
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Crane Invoqué (ATK:2500/DEF:1200/LV:6)
+  [1] Rogue Doll (ATK:1600/DEF:1000/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] White Duston (ATK:0/DEF:1000) [⚔️ ATK]
+      [1] Petit D (ATK:1100/DEF:700) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 18 | Agent action:
+   DIRECT ATTACK: Petit D (ATK:1100) → Opponent LP (5800 → 4700)
+   💥 Dealt 1100 damage! (Opp LP: 5800 → 4700)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 4700
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Crane Invoqué (ATK:2500/DEF:1200/LV:6)
+  [1] Rogue Doll (ATK:1600/DEF:1000/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] White Duston (ATK:0/DEF:1000) [⚔️ ATK]
+      [1] Petit D (ATK:1100/DEF:700) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 19 | Agent action:
+   DIRECT ATTACK: Petit D (ATK:1100) → Opponent LP (4700 → 3600)
+   💥 Dealt 1100 damage! (Opp LP: 4700 → 3600)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 3600
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Crane Invoqué (ATK:2500/DEF:1200/LV:6)
+  [1] Rogue Doll (ATK:1600/DEF:1000/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] White Duston (ATK:0/DEF:1000) [⚔️ ATK]
+      [1] Petit D (ATK:1100/DEF:700) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 20 | Agent action:
+   DIRECT ATTACK: Petit D (ATK:1100) → Opponent LP (3600 → 2500)
+   💥 Dealt 1100 damage! (Opp LP: 3600 → 2500)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 2500
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Crane Invoqué (ATK:2500/DEF:1200/LV:6)
+  [1] Rogue Doll (ATK:1600/DEF:1000/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] White Duston (ATK:0/DEF:1000) [⚔️ ATK]
+      [1] Petit D (ATK:1100/DEF:700) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 21 | Agent action:
+   DIRECT ATTACK: Petit D (ATK:1100) → Opponent LP (2500 → 1400)
+   💥 Dealt 1100 damage! (Opp LP: 2500 → 1400)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 1400
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Crane Invoqué (ATK:2500/DEF:1200/LV:6)
+  [1] Rogue Doll (ATK:1600/DEF:1000/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] White Duston (ATK:0/DEF:1000) [⚔️ ATK]
+      [1] Petit D (ATK:1100/DEF:700) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 22 | Agent action:
+   DIRECT ATTACK: Petit D (ATK:1100) → Opponent LP (1400 → 300)
+   💥 Dealt 1100 damage! (Opp LP: 1400 → 300)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 300
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Crane Invoqué (ATK:2500/DEF:1200/LV:6)
+  [1] Rogue Doll (ATK:1600/DEF:1000/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] White Duston (ATK:0/DEF:1000) [⚔️ ATK]
+      [1] Petit D (ATK:1100/DEF:700) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 23 | Agent action:
+   DIRECT ATTACK: Petit D (ATK:1100) → Opponent LP (300 → -800)
+   💥 Dealt 300 damage! (Opp LP: 300 → 0)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 0
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Crane Invoqué (ATK:2500/DEF:1200/LV:6)
+  [1] Rogue Doll (ATK:1600/DEF:1000/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] White Duston (ATK:0/DEF:1000) [⚔️ ATK]
+      [1] Petit D (ATK:1100/DEF:700) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+======================================================================
+GAME 4 RESULT: 🏆 VICTORY
+======================================================================
+Final LP: Agent 8000 vs Opponent 0
+Margin: +8000 LP
+
+======================================================================
+GAME STATISTICS
+======================================================================
+Total steps: 23
+Total reward: 7.20
+Turns survived: 3
+
+Actions taken:
+  - attack_direct: 11
+  - end_phase: 9
+  - summon_atk: 2
+  - pass: 1
+
+Combat stats:
+  - Monsters summoned: 2
+  - Attacks made: 11
+  - Max monsters on field: 2
+  - Damage dealt: 8000
+  - Damage taken: 0
+======================================================================
+
+
+######################################################################
+GAME 5
+######################################################################
+
+======================================================================
+TURN 1 | PHASE: draw | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 5 cards | Deck: 35 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 35 cards | Normal summon used: False
+   Hand (5 cards):
+  [0] Koumori Dragon (ATK:1500/DEF:1200/LV:4)
+  [1] Celtic Guardian (ATK:1400/DEF:1200/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [4] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 1 | Agent action:
+   END PHASE (draw)
+
+🎯 Step 2 | Agent action:
+   END PHASE (standby)
+
+🎯 Step 3 | Agent action:
+   SUMMON in ATK position: Aix Raider (ATK:1700) from hand slot 2
+
+======================================================================
+TURN 1 | PHASE: main_1 | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 5 cards | Deck: 35 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 35 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Koumori Dragon (ATK:1500/DEF:1200/LV:4)
+  [1] Celtic Guardian (ATK:1400/DEF:1200/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] Aix Raider (ATK:1700/DEF:1150) [⚔️ ATK]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 4 | Agent action:
+   PASS (no action)
+
+🎯 Step 5 | Agent action:
+   PASS (no action)
+
+🎯 Step 6 | Agent action:
+   PASS (no action)
+
+🎯 Step 7 | Agent action:
+   PASS (no action)
+
+🎯 Step 8 | Agent action:
+   END PHASE (main_1)
+
+🎯 Step 9 | Agent action:
+   END PHASE (battle)
+
+🎯 Step 10 | Agent action:
+   END PHASE (main_2)
+
+🎯 Step 11 | Agent action:
+   END PHASE (end)
+
+🎯 Step 12 | Agent action:
+   END PHASE (draw)
+
+🎯 Step 13 | Agent action:
+   END PHASE (standby)
+
+🎯 Step 14 | Agent action:
+   SUMMON in ATK position: Beaver Warrior (ATK:1200) from hand slot 4
+
+======================================================================
+TURN 3 | PHASE: main_1 | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 8000
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Koumori Dragon (ATK:1500/DEF:1200/LV:4)
+  [1] Celtic Guardian (ATK:1400/DEF:1200/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] Aix Raider (ATK:1700/DEF:1150) [⚔️ ATK]
+      [1] Beaver Warrior (ATK:1200/DEF:1500) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 15 | Agent action:
+   END PHASE (main_1)
+
+🎯 Step 16 | Agent action:
+   DIRECT ATTACK: Aix Raider (ATK:1700) → Opponent LP (8000 → 6300)
+   💥 Dealt 1700 damage! (Opp LP: 8000 → 6300)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 6300
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Koumori Dragon (ATK:1500/DEF:1200/LV:4)
+  [1] Celtic Guardian (ATK:1400/DEF:1200/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] Aix Raider (ATK:1700/DEF:1150) [⚔️ ATK]
+      [1] Beaver Warrior (ATK:1200/DEF:1500) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 17 | Agent action:
+   DIRECT ATTACK: Aix Raider (ATK:1700) → Opponent LP (6300 → 4600)
+   💥 Dealt 1700 damage! (Opp LP: 6300 → 4600)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 4600
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Koumori Dragon (ATK:1500/DEF:1200/LV:4)
+  [1] Celtic Guardian (ATK:1400/DEF:1200/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] Aix Raider (ATK:1700/DEF:1150) [⚔️ ATK]
+      [1] Beaver Warrior (ATK:1200/DEF:1500) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 18 | Agent action:
+   DIRECT ATTACK: Aix Raider (ATK:1700) → Opponent LP (4600 → 2900)
+   💥 Dealt 1700 damage! (Opp LP: 4600 → 2900)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 2900
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Koumori Dragon (ATK:1500/DEF:1200/LV:4)
+  [1] Celtic Guardian (ATK:1400/DEF:1200/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] Aix Raider (ATK:1700/DEF:1150) [⚔️ ATK]
+      [1] Beaver Warrior (ATK:1200/DEF:1500) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 19 | Agent action:
+   DIRECT ATTACK: Beaver Warrior (ATK:1200) → Opponent LP (2900 → 1700)
+   💥 Dealt 1200 damage! (Opp LP: 2900 → 1700)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 1700
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Koumori Dragon (ATK:1500/DEF:1200/LV:4)
+  [1] Celtic Guardian (ATK:1400/DEF:1200/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] Aix Raider (ATK:1700/DEF:1150) [⚔️ ATK]
+      [1] Beaver Warrior (ATK:1200/DEF:1500) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 20 | Agent action:
+   DIRECT ATTACK: Beaver Warrior (ATK:1200) → Opponent LP (1700 → 500)
+   💥 Dealt 1200 damage! (Opp LP: 1700 → 500)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 500
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Koumori Dragon (ATK:1500/DEF:1200/LV:4)
+  [1] Celtic Guardian (ATK:1400/DEF:1200/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] Aix Raider (ATK:1700/DEF:1150) [⚔️ ATK]
+      [1] Beaver Warrior (ATK:1200/DEF:1500) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+🎯 Step 21 | Agent action:
+   DIRECT ATTACK: Beaver Warrior (ATK:1200) → Opponent LP (500 → -700)
+   💥 Dealt 500 damage! (Opp LP: 500 → 0)
+
+======================================================================
+TURN 3 | PHASE: battle | Current Player: 0
+======================================================================
+
+👾 OPPONENT:
+   LP: 0
+   Hand: 6 cards | Deck: 34 cards
+   Monster Zones:
+      [0] [Empty]
+      [1] [Empty]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+
+----------------------------------------------------------------------
+
+🤖 AGENT:
+   LP: 8000
+   Deck: 34 cards | Normal summon used: True
+   Hand (4 cards):
+  [0] Koumori Dragon (ATK:1500/DEF:1200/LV:4)
+  [1] Celtic Guardian (ATK:1400/DEF:1200/LV:4)
+  [2] Aix Raider (ATK:1700/DEF:1150/LV:4)
+  [3] Petit D (ATK:1100/DEF:700/LV:3)
+   Monster Zones:
+      [0] Aix Raider (ATK:1700/DEF:1150) [⚔️ ATK]
+      [1] Beaver Warrior (ATK:1200/DEF:1500) [⚔️ ATK]
+      [2] [Empty]
+      [3] [Empty]
+      [4] [Empty]
+======================================================================
+
+======================================================================
+GAME 5 RESULT: 🏆 VICTORY
+======================================================================
+Final LP: Agent 8000 vs Opponent 0
+Margin: +8000 LP
+
+======================================================================
+GAME STATISTICS
+======================================================================
+Total steps: 21
+Total reward: 6.17
+Turns survived: 3
+
+Actions taken:
+  - end_phase: 9
+  - attack_direct: 6
+  - pass: 4
+  - summon_atk: 2
+
+Combat stats:
+  - Monsters summoned: 2
+  - Attacks made: 6
+  - Max monsters on field: 2
+  - Damage dealt: 8000
+  - Damage taken: 0
+======================================================================
+
+
+######################################################################
+OVERALL SUMMARY
+######################################################################
+
+Games played: 5
+Wins: 4/5 (80.0%)
+Average steps: 115.6
+Average LP difference: +6400
+Average damage dealt: 6400
+Average monsters summoned: 2.2
+Average attacks made: 5.8
+
+######################################################################
+

@@ -1,0 +1,3455 @@
+======================================================================
+DETAILED GAME ANALYSIS - INCLUDING BOT ACTIONS
+======================================================================
+Loading trained agent...
+✅ Model loaded: models/best_dqn_embeddings.pth
+   Trained winrate: 1.0
+======================================================================
+
+
+######################################################################
+GAME 1
+######################################################################
+
+======================================================================
+INITIAL STATE - TURN 1
+======================================================================
+Agent LP: 8000
+Bot LP: 8000
+Agent hand: 5 cards
+Bot hand: 5 cards
+
+[Turn 1] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 1
+  Agent LP: 8000 | Monsters: 1
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 3] 🤖 AGENT: SUMMON Mystical Elf (ATK:800) in ATK mode
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Mystical Elf (ATK:800) → 800 damage
+   💥 Agent dealt 800 damage! (Bot LP: 8000 → 7200)
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 3
+  Agent LP: 8000 | Monsters: 2
+  Bot LP: 7200 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 5] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 5] 🤖 AGENT: DIRECT ATTACK with Beaver Warrior (ATK:1200) → 1200 damage
+   💥 Agent dealt 1200 damage! (Bot LP: 7200 → 6000)
+
+[Turn 5] 🤖 AGENT: DIRECT ATTACK with Mystical Elf (ATK:800) → 800 damage
+   💥 Agent dealt 800 damage! (Bot LP: 6000 → 5200)
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 5
+  Agent LP: 8000 | Monsters: 3
+  Bot LP: 5200 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 7] 🤖 AGENT: DIRECT ATTACK with Beaver Warrior (ATK:1200) → 1200 damage
+   💥 Agent dealt 1200 damage! (Bot LP: 5200 → 4000)
+
+[Turn 7] 🤖 AGENT: DIRECT ATTACK with Mystical Elf (ATK:800) → 800 damage
+   💥 Agent dealt 800 damage! (Bot LP: 4000 → 3200)
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 7
+  Agent LP: 8000 | Monsters: 3
+  Bot LP: 3200 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 9] 🤖 AGENT: DIRECT ATTACK with Mystical Elf (ATK:800) → 800 damage
+   💥 Agent dealt 800 damage! (Bot LP: 3200 → 2400)
+
+[Turn 9] 🤖 AGENT: DIRECT ATTACK with Beaver Warrior (ATK:1200) → 1200 damage
+   💥 Agent dealt 1200 damage! (Bot LP: 2400 → 1200)
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 9
+  Agent LP: 8000 | Monsters: 3
+  Bot LP: 1200 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 11] 🤖 AGENT: SUMMON Koumori Dragon (ATK:1500) in ATK mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 11
+  Agent LP: 8000 | Monsters: 4
+  Bot LP: 1200 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 13] 🤖 AGENT: SET monster: Rogue Doll (face-down)
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 13
+  Agent LP: 8000 | Monsters: 5
+  Bot LP: 1200 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SET monster: Winged Dragon, Guardian of the Fortress #1 (face-down)
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SET monster: Winged Dragon, Guardian of the Fortress #1 (face-down)
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SET monster: Winged Dragon, Guardian of the Fortress #1 (face-down)
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SET monster: Winged Dragon, Guardian of the Fortress #1 (face-down)
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SET monster: Winged Dragon, Guardian of the Fortress #1 (face-down)
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (DEF:1200) in DEF mode
+
+======================================================================
+GAME 1 RESULT: 🏆 AGENT WINS
+======================================================================
+Final LP: Agent 8000 vs Bot 1200
+Margin: +6800 LP
+Total steps: 500
+Total turns: 15
+
+======================================================================
+DETAILED STATISTICS
+======================================================================
+
+🤖 AGENT STATISTICS:
+  Actions breakdown:
+    - summon_def: 286
+    - pass: 95
+    - summon_atk: 59
+    - end_phase: 46
+    - set_monster: 7
+    - attack_direct: 7
+
+  Combat stats:
+    - Monsters summoned: 345
+    - Monsters set: 7
+    - Total attacks: 7
+      • Direct attacks: 7
+      • Monster attacks: 0
+    - Damage dealt: 6800
+    - Damage taken: 0
+
+👾 BOT STATISTICS:
+  Actions breakdown:
+
+  Combat stats:
+    - Monsters summoned: 0
+    - Monsters set: 0
+    - Total attacks: 0
+      • Direct attacks: 0
+      • Monster attacks: 0
+    - Damage dealt: 0
+    - Damage taken: 6800
+======================================================================
+
+
+######################################################################
+GAME 2
+######################################################################
+
+======================================================================
+INITIAL STATE - TURN 1
+======================================================================
+Agent LP: 8000
+Bot LP: 8000
+Agent hand: 5 cards
+Bot hand: 5 cards
+
+[Turn 1] 🤖 AGENT: SUMMON Rogue Doll (DEF:1000) in DEF mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 1
+  Agent LP: 8000 | Monsters: 1
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 3] 🤖 AGENT: SUMMON Beaver Warrior (DEF:1500) in DEF mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 3
+  Agent LP: 8000 | Monsters: 2
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 5] 🤖 AGENT: SUMMON Petit D (ATK:1100) in ATK mode
+
+[Turn 5] 🤖 AGENT: DIRECT ATTACK with Petit D (ATK:1100) → 1100 damage
+   💥 Agent dealt 1100 damage! (Bot LP: 8000 → 6900)
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 5
+  Agent LP: 8000 | Monsters: 3
+  Bot LP: 6900 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 7] 🤖 AGENT: SUMMON Mystical Elf (ATK:800) in ATK mode
+
+[Turn 7] 🤖 AGENT: DIRECT ATTACK with Petit D (ATK:1100) → 1100 damage
+   💥 Agent dealt 1100 damage! (Bot LP: 6900 → 5800)
+
+[Turn 7] 🤖 AGENT: DIRECT ATTACK with Mystical Elf (ATK:800) → 800 damage
+   💥 Agent dealt 800 damage! (Bot LP: 5800 → 5000)
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 7
+  Agent LP: 8000 | Monsters: 4
+  Bot LP: 5000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 9] 🤖 AGENT: SUMMON Koumori Dragon (ATK:1500) in ATK mode
+
+[Turn 9] 🤖 AGENT: DIRECT ATTACK with Petit D (ATK:1100) → 1100 damage
+   💥 Agent dealt 1100 damage! (Bot LP: 5000 → 3900)
+
+[Turn 9] 🤖 AGENT: DIRECT ATTACK with Mystical Elf (ATK:800) → 800 damage
+   💥 Agent dealt 800 damage! (Bot LP: 3900 → 3100)
+
+[Turn 9] 🤖 AGENT: DIRECT ATTACK with Koumori Dragon (ATK:1500) → 1500 damage
+   💥 Agent dealt 1500 damage! (Bot LP: 3100 → 1600)
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 9
+  Agent LP: 8000 | Monsters: 5
+  Bot LP: 1600 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 11] 🤖 AGENT: DIRECT ATTACK with Petit D (ATK:1100) → 1100 damage
+   💥 Agent dealt 1100 damage! (Bot LP: 1600 → 500)
+
+[Turn 11] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 11
+  Agent LP: 8000 | Monsters: 5
+  Bot LP: 500 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Battle Ox (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Battle Ox (face-down)
+
+======================================================================
+GAME 2 RESULT: 🏆 AGENT WINS
+======================================================================
+Final LP: Agent 8000 vs Bot 500
+Margin: +7500 LP
+Total steps: 500
+Total turns: 13
+
+======================================================================
+DETAILED STATISTICS
+======================================================================
+
+🤖 AGENT STATISTICS:
+  Actions breakdown:
+    - pass: 211
+    - set_monster: 179
+    - summon_atk: 63
+    - end_phase: 38
+    - attack_direct: 7
+    - summon_def: 2
+
+  Combat stats:
+    - Monsters summoned: 65
+    - Monsters set: 179
+    - Total attacks: 7
+      • Direct attacks: 7
+      • Monster attacks: 0
+    - Damage dealt: 7500
+    - Damage taken: 0
+
+👾 BOT STATISTICS:
+  Actions breakdown:
+
+  Combat stats:
+    - Monsters summoned: 0
+    - Monsters set: 0
+    - Total attacks: 0
+      • Direct attacks: 0
+      • Monster attacks: 0
+    - Damage dealt: 0
+    - Damage taken: 7500
+======================================================================
+
+
+######################################################################
+GAME 3
+######################################################################
+
+======================================================================
+INITIAL STATE - TURN 1
+======================================================================
+Agent LP: 8000
+Bot LP: 8000
+Agent hand: 5 cards
+Bot hand: 5 cards
+
+[Turn 1] 🤖 AGENT: SET monster: Beaver Warrior (face-down)
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 1
+  Agent LP: 8000 | Monsters: 1
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 3] 🤖 AGENT: SUMMON Silver Fang (DEF:800) in DEF mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 3
+  Agent LP: 8000 | Monsters: 2
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 5] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 5] 🤖 AGENT: DIRECT ATTACK with Aix Raider (ATK:1700) → 1700 damage
+   💥 Agent dealt 1700 damage! (Bot LP: 8000 → 6300)
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 5
+  Agent LP: 8000 | Monsters: 3
+  Bot LP: 6300 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 7] 🤖 AGENT: DIRECT ATTACK with Aix Raider (ATK:1700) → 1700 damage
+   💥 Agent dealt 1700 damage! (Bot LP: 6300 → 4600)
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 7
+  Agent LP: 8000 | Monsters: 3
+  Bot LP: 4600 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 9] 🤖 AGENT: DIRECT ATTACK with Aix Raider (ATK:1700) → 1700 damage
+   💥 Agent dealt 1700 damage! (Bot LP: 4600 → 2900)
+
+[Turn 9] 🤖 AGENT: SUMMON Rogue Doll (ATK:1600) in ATK mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 9
+  Agent LP: 8000 | Monsters: 4
+  Bot LP: 2900 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 11] 🤖 AGENT: DIRECT ATTACK with Rogue Doll (ATK:1600) → 1600 damage
+   💥 Agent dealt 1600 damage! (Bot LP: 2900 → 1300)
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 11
+  Agent LP: 8000 | Monsters: 4
+  Bot LP: 1300 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 13] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 13
+  Agent LP: 8000 | Monsters: 5
+  Bot LP: 1300 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (DEF:1500) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SET monster: Celtic Guardian (face-down)
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (DEF:1500) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (DEF:1500) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (DEF:1500) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (DEF:1500) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (DEF:1500) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (DEF:1500) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (DEF:1500) in DEF mode
+
+[Turn 15] 🤖 AGENT: SET monster: Celtic Guardian (face-down)
+
+[Turn 15] 🤖 AGENT: SET monster: Celtic Guardian (face-down)
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (DEF:1500) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (DEF:1500) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (DEF:1500) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (DEF:1500) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (DEF:1500) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (DEF:1500) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (DEF:1500) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (DEF:1500) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+[Turn 15] 🤖 AGENT: SUMMON Celtic Guardian (DEF:1200) in DEF mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 15
+  Agent LP: 8000 | Monsters: 5
+  Bot LP: 1300 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+[Turn 17] 🤖 AGENT: SUMMON White Duston (DEF:1000) in DEF mode
+
+======================================================================
+GAME 3 RESULT: 🏆 AGENT WINS
+======================================================================
+Final LP: Agent 8000 vs Bot 1300
+Margin: +6700 LP
+Total steps: 500
+Total turns: 17
+
+======================================================================
+DETAILED STATISTICS
+======================================================================
+
+🤖 AGENT STATISTICS:
+  Actions breakdown:
+    - summon_def: 342
+    - pass: 53
+    - end_phase: 50
+    - summon_atk: 47
+    - set_monster: 4
+    - attack_direct: 4
+
+  Combat stats:
+    - Monsters summoned: 389
+    - Monsters set: 4
+    - Total attacks: 4
+      • Direct attacks: 4
+      • Monster attacks: 0
+    - Damage dealt: 6700
+    - Damage taken: 0
+
+👾 BOT STATISTICS:
+  Actions breakdown:
+
+  Combat stats:
+    - Monsters summoned: 0
+    - Monsters set: 0
+    - Total attacks: 0
+      • Direct attacks: 0
+      • Monster attacks: 0
+    - Damage dealt: 0
+    - Damage taken: 6700
+======================================================================
+
+
+######################################################################
+GAME 4
+######################################################################
+
+======================================================================
+INITIAL STATE - TURN 1
+======================================================================
+Agent LP: 8000
+Bot LP: 8000
+Agent hand: 5 cards
+Bot hand: 5 cards
+
+[Turn 1] 🤖 AGENT: SUMMON Silver Fang (DEF:800) in DEF mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 1
+  Agent LP: 8000 | Monsters: 1
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 3] 🤖 AGENT: SUMMON Battle Ox (DEF:1000) in DEF mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 3
+  Agent LP: 8000 | Monsters: 2
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 5] 🤖 AGENT: SUMMON White Duston (ATK:0) in ATK mode
+
+[Turn 5] 🤖 AGENT: DIRECT ATTACK with White Duston (ATK:0) → 0 damage
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 5
+  Agent LP: 8000 | Monsters: 3
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 7] 🤖 AGENT: DIRECT ATTACK with White Duston (ATK:0) → 0 damage
+
+[Turn 7] 🤖 AGENT: SET monster: Winged Dragon, Guardian of the Fortress #1 (face-down)
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 7
+  Agent LP: 8000 | Monsters: 4
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 9] 🤖 AGENT: DIRECT ATTACK with White Duston (ATK:0) → 0 damage
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 9
+  Agent LP: 8000 | Monsters: 4
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 11] 🤖 AGENT: DIRECT ATTACK with White Duston (ATK:0) → 0 damage
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 11
+  Agent LP: 8000 | Monsters: 4
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 13] 🤖 AGENT: DIRECT ATTACK with White Duston (ATK:0) → 0 damage
+
+[Turn 13] 🤖 AGENT: SUMMON Mystical Elf (DEF:2000) in DEF mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 13
+  Agent LP: 8000 | Monsters: 5
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 15] 🤖 AGENT: DIRECT ATTACK with White Duston (ATK:0) → 0 damage
+
+[Turn 15] 🤖 AGENT: SUMMON Koumori Dragon (ATK:1500) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Koumori Dragon (ATK:1500) in ATK mode
+
+[Turn 15] 🤖 AGENT: SUMMON Koumori Dragon (ATK:1500) in ATK mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 15
+  Agent LP: 8000 | Monsters: 5
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 17] 🤖 AGENT: DIRECT ATTACK with White Duston (ATK:0) → 0 damage
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 17
+  Agent LP: 8000 | Monsters: 5
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 19] 🤖 AGENT: DIRECT ATTACK with White Duston (ATK:0) → 0 damage
+
+[Turn 19] 🤖 AGENT: SET monster: Koumori Dragon (face-down)
+
+[Turn 19] 🤖 AGENT: SET monster: Koumori Dragon (face-down)
+
+[Turn 19] 🤖 AGENT: SET monster: Koumori Dragon (face-down)
+
+[Turn 19] 🤖 AGENT: SET monster: Koumori Dragon (face-down)
+
+[Turn 19] 🤖 AGENT: SET monster: Koumori Dragon (face-down)
+
+[Turn 19] 🤖 AGENT: SET monster: Koumori Dragon (face-down)
+
+[Turn 19] 🤖 AGENT: SET monster: Koumori Dragon (face-down)
+
+[Turn 19] 🤖 AGENT: SUMMON Koumori Dragon (ATK:1500) in ATK mode
+
+[Turn 19] 🤖 AGENT: SET monster: Koumori Dragon (face-down)
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 19
+  Agent LP: 8000 | Monsters: 5
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 21] 🤖 AGENT: DIRECT ATTACK with White Duston (ATK:0) → 0 damage
+
+[Turn 21] 🤖 AGENT: SET monster: Koumori Dragon (face-down)
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 21
+  Agent LP: 8000 | Monsters: 5
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 23] 🤖 AGENT: DIRECT ATTACK with White Duston (ATK:0) → 0 damage
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 23
+  Agent LP: 8000 | Monsters: 5
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 25] 🤖 AGENT: DIRECT ATTACK with White Duston (ATK:0) → 0 damage
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 25
+  Agent LP: 8000 | Monsters: 5
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 27] 🤖 AGENT: DIRECT ATTACK with White Duston (ATK:0) → 0 damage
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 27
+  Agent LP: 8000 | Monsters: 5
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 29] 🤖 AGENT: DIRECT ATTACK with White Duston (ATK:0) → 0 damage
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 29
+  Agent LP: 8000 | Monsters: 5
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 31] 🤖 AGENT: DIRECT ATTACK with White Duston (ATK:0) → 0 damage
+
+======================================================================
+GAME 4 RESULT: 💀 BOT WINS
+======================================================================
+Final LP: Agent 8000 vs Bot 8000
+Margin: +0 LP
+Total steps: 500
+Total turns: 31
+
+======================================================================
+DETAILED STATISTICS
+======================================================================
+
+🤖 AGENT STATISTICS:
+  Actions breakdown:
+    - pass: 375
+    - end_phase: 93
+    - attack_direct: 14
+    - set_monster: 10
+    - summon_atk: 5
+    - summon_def: 3
+
+  Combat stats:
+    - Monsters summoned: 8
+    - Monsters set: 10
+    - Total attacks: 14
+      • Direct attacks: 14
+      • Monster attacks: 0
+    - Damage dealt: 0
+    - Damage taken: 0
+
+👾 BOT STATISTICS:
+  Actions breakdown:
+
+  Combat stats:
+    - Monsters summoned: 0
+    - Monsters set: 0
+    - Total attacks: 0
+      • Direct attacks: 0
+      • Monster attacks: 0
+    - Damage dealt: 0
+    - Damage taken: 0
+======================================================================
+
+
+######################################################################
+GAME 5
+######################################################################
+
+======================================================================
+INITIAL STATE - TURN 1
+======================================================================
+Agent LP: 8000
+Bot LP: 8000
+Agent hand: 5 cards
+Bot hand: 5 cards
+
+[Turn 1] 🤖 AGENT: SUMMON Mystical Elf (DEF:2000) in DEF mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 1
+  Agent LP: 8000 | Monsters: 1
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 3] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Winged Dragon, Guardian of the Fortress #1 (ATK:1400) → 1400 damage
+   💥 Agent dealt 1400 damage! (Bot LP: 8000 → 6600)
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 3
+  Agent LP: 8000 | Monsters: 2
+  Bot LP: 6600 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 5] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 5] 🤖 AGENT: DIRECT ATTACK with Beaver Warrior (ATK:1200) → 1200 damage
+   💥 Agent dealt 1200 damage! (Bot LP: 6600 → 5400)
+
+[Turn 5] 🤖 AGENT: DIRECT ATTACK with Winged Dragon, Guardian of the Fortress #1 (ATK:1400) → 1400 damage
+   💥 Agent dealt 1400 damage! (Bot LP: 5400 → 4000)
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 5
+  Agent LP: 8000 | Monsters: 3
+  Bot LP: 4000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 7] 🤖 AGENT: SUMMON Petit D (ATK:1100) in ATK mode
+
+[Turn 7] 🤖 AGENT: DIRECT ATTACK with Petit D (ATK:1100) → 1100 damage
+   💥 Agent dealt 1100 damage! (Bot LP: 4000 → 2900)
+
+[Turn 7] 🤖 AGENT: DIRECT ATTACK with Beaver Warrior (ATK:1200) → 1200 damage
+   💥 Agent dealt 1200 damage! (Bot LP: 2900 → 1700)
+
+[Turn 7] 🤖 AGENT: DIRECT ATTACK with Winged Dragon, Guardian of the Fortress #1 (ATK:1400) → 1400 damage
+   💥 Agent dealt 1400 damage! (Bot LP: 1700 → 300)
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 7
+  Agent LP: 8000 | Monsters: 4
+  Bot LP: 300 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 9] 🤖 AGENT: SUMMON White Duston (ATK:0) in ATK mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 9
+  Agent LP: 8000 | Monsters: 5
+  Bot LP: 300 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 11] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 11
+  Agent LP: 8000 | Monsters: 5
+  Bot LP: 300 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+[Turn 13] 🤖 AGENT: SET monster: Aix Raider (face-down)
+
+======================================================================
+GAME 5 RESULT: 🏆 AGENT WINS
+======================================================================
+Final LP: Agent 8000 vs Bot 300
+Margin: +7700 LP
+Total steps: 500
+Total turns: 13
+
+======================================================================
+DETAILED STATISTICS
+======================================================================
+
+🤖 AGENT STATISTICS:
+  Actions breakdown:
+    - set_monster: 303
+    - summon_atk: 86
+    - pass: 66
+    - end_phase: 38
+    - attack_direct: 6
+    - summon_def: 1
+
+  Combat stats:
+    - Monsters summoned: 87
+    - Monsters set: 303
+    - Total attacks: 6
+      • Direct attacks: 6
+      • Monster attacks: 0
+    - Damage dealt: 7700
+    - Damage taken: 0
+
+👾 BOT STATISTICS:
+  Actions breakdown:
+
+  Combat stats:
+    - Monsters summoned: 0
+    - Monsters set: 0
+    - Total attacks: 0
+      • Direct attacks: 0
+      • Monster attacks: 0
+    - Damage dealt: 0
+    - Damage taken: 7700
+======================================================================
+
+
+######################################################################
+OVERALL SUMMARY
+######################################################################
+
+Games played: 5
+Agent wins: 4/5 (80.0%)
+Bot wins: 1/5 (20.0%)
+
+🤖 AGENT TOTALS:
+  - Monsters summoned: 894
+  - Attacks made: 38
+  - Total damage: 28700
+
+👾 BOT TOTALS:
+  - Monsters summoned: 0
+  - Attacks made: 0
+  - Total damage: 0
+
+######################################################################
+

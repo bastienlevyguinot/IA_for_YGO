@@ -1,0 +1,77 @@
+============================================================
+DQN WITH CARD EMBEDDINGS - Yu-Gi-Oh! Training
+============================================================
+Target: 95% winrate vs random bot
+Max episodes: 2000
+Evaluation: Every 50 episodes (20 games)
+============================================================
+
+Device: cpu
+
+🧠 Model: 535,381 parameters
+📦 Replay buffer: 50,000 capacity
+🎯 Card embeddings: 200 cards × 32 dims
+
+Episode 10/2000 | Reward: 151.00 | Steps: 315 | Loss: 0.0007 | ε: 0.951
+Episode 20/2000 | Reward: 134.27 | Steps: 364 | Loss: 0.0021 | ε: 0.905
+Episode 30/2000 | Reward: 108.28 | Steps: 378 | Loss: 0.0035 | ε: 0.860
+Episode 40/2000 | Reward: 109.36 | Steps: 280 | Loss: 0.0053 | ε: 0.818
+Episode 50/2000 | Reward: 126.65 | Steps: 223 | Loss: 0.0085 | ε: 0.778
+
+============================================================
+EVALUATION after episode 50
+============================================================
+  Game 1/20: WIN | Steps: 500 | LP: 8000 vs 7200
+  Game 2/20: WIN | Steps: 500 | LP: 8000 vs 5500
+  Game 3/20: WIN | Steps: 500 | LP: 8000 vs 5500
+  Game 4/20: WIN | Steps: 500 | LP: 8000 vs 5100
+  Game 5/20: WIN | Steps: 500 | LP: 8000 vs 7200
+  Game 6/20: WIN | Steps: 500 | LP: 8000 vs 5600
+  Game 7/20: WIN | Steps: 500 | LP: 8000 vs 5300
+  Game 8/20: WIN | Steps: 500 | LP: 8000 vs 5400
+  Game 9/20: WIN | Steps: 500 | LP: 8000 vs 5100
+  Game 10/20: WIN | Steps: 500 | LP: 8000 vs 4900
+  Game 11/20: WIN | Steps: 500 | LP: 8000 vs 5600
+  Game 12/20: WIN | Steps: 500 | LP: 8000 vs 5700
+  Game 13/20: WIN | Steps: 500 | LP: 8000 vs 5800
+  Game 14/20: WIN | Steps: 500 | LP: 8000 vs 5400
+  Game 15/20: WIN | Steps: 500 | LP: 8000 vs 4900
+  Game 16/20: WIN | Steps: 500 | LP: 8000 vs 5500
+  Game 17/20: WIN | Steps: 500 | LP: 8000 vs 5000
+  Game 18/20: WIN | Steps: 500 | LP: 8000 vs 5500
+  Game 19/20: WIN | Steps: 500 | LP: 8000 vs 5500
+  Game 20/20: WIN | Steps: 500 | LP: 8000 vs 5200
+
+📊 Results:
+   Winrate: 100.0% (20/20)
+   Avg steps: 500.0
+   Avg LP diff: +2455
+   ✅ New best model saved! (winrate: 100.0%)
+
+============================================================
+🎉 TARGET REACHED! Winrate: 100.0% >= 95%
+============================================================
+
+============================================================
+TRAINING COMPLETE
+============================================================
+Total episodes: 50
+Total time: 1.0 minutes
+Best winrate: 100.0%
+
+Final model saved to: models/final_dqn_embeddings.pth
+Best model saved to: models/best_dqn_embeddings.pth
+
+============================================================
+FINAL EVALUATION (100 games)
+============================================================
+
+🏆 Final Results:
+   Winrate: 99.0% (99/100)
+   Avg steps: 463.9
+   Avg LP diff: +3325
+
+✅ SUCCESS! Agent achieved 99.0% winrate!
+
+============================================================
+

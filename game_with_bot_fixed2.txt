@@ -1,0 +1,379 @@
+======================================================================
+DETAILED GAME ANALYSIS - INCLUDING BOT ACTIONS
+======================================================================
+Loading trained agent...
+✅ Model loaded: models/best_dqn_embeddings.pth
+   Trained winrate: 1.0
+======================================================================
+
+
+######################################################################
+GAME 1
+######################################################################
+
+======================================================================
+INITIAL STATE - TURN 1
+======================================================================
+Agent LP: 8000
+Bot LP: 8000
+Agent hand: 5 cards
+Bot hand: 5 cards
+
+[Turn 1] 🤖 AGENT: SUMMON Petit D (ATK:1100) in ATK mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 1
+  Agent LP: 8000 | Monsters: 1
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 3] 🤖 AGENT: SUMMON Rogue Doll (ATK:1600) in ATK mode
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Rogue Doll (ATK:1600) → 1600 damage
+   💥 Agent dealt 1600 damage! (Bot LP: 8000 → 6400)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Petit D (ATK:1100) → 1100 damage
+   💥 Agent dealt 1100 damage! (Bot LP: 6400 → 5300)
+
+======================================================================
+GAME 1 RESULT: 🏆 AGENT WINS
+======================================================================
+Final LP: Agent 8000 vs Bot 5300
+Margin: +2700 LP
+Total steps: 500
+Total turns: 3
+
+======================================================================
+DETAILED STATISTICS
+======================================================================
+
+🤖 AGENT STATISTICS:
+  Actions breakdown:
+    - pass: 487
+    - end_phase: 9
+    - summon_atk: 2
+    - attack_direct: 2
+
+  Combat stats:
+    - Monsters summoned: 2
+    - Monsters set: 0
+    - Total attacks: 2
+      • Direct attacks: 2
+      • Monster attacks: 0
+    - Damage dealt: 2700
+    - Damage taken: 0
+
+👾 BOT STATISTICS:
+  Actions breakdown:
+
+  Combat stats:
+    - Monsters summoned: 0
+    - Monsters set: 0
+    - Total attacks: 0
+      • Direct attacks: 0
+      • Monster attacks: 0
+    - Damage dealt: 0
+    - Damage taken: 2700
+======================================================================
+
+
+######################################################################
+GAME 2
+######################################################################
+
+======================================================================
+INITIAL STATE - TURN 1
+======================================================================
+Agent LP: 8000
+Bot LP: 8000
+Agent hand: 5 cards
+Bot hand: 5 cards
+
+[Turn 1] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 1
+  Agent LP: 8000 | Monsters: 1
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 3] 🤖 AGENT: SUMMON Koumori Dragon (ATK:1500) in ATK mode
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Beaver Warrior (ATK:1200) → 1200 damage
+   💥 Agent dealt 1200 damage! (Bot LP: 8000 → 6800)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Koumori Dragon (ATK:1500) → 1500 damage
+   💥 Agent dealt 1500 damage! (Bot LP: 6800 → 5300)
+
+======================================================================
+GAME 2 RESULT: 🏆 AGENT WINS
+======================================================================
+Final LP: Agent 8000 vs Bot 5300
+Margin: +2700 LP
+Total steps: 500
+Total turns: 3
+
+======================================================================
+DETAILED STATISTICS
+======================================================================
+
+🤖 AGENT STATISTICS:
+  Actions breakdown:
+    - pass: 487
+    - end_phase: 9
+    - summon_atk: 2
+    - attack_direct: 2
+
+  Combat stats:
+    - Monsters summoned: 2
+    - Monsters set: 0
+    - Total attacks: 2
+      • Direct attacks: 2
+      • Monster attacks: 0
+    - Damage dealt: 2700
+    - Damage taken: 0
+
+👾 BOT STATISTICS:
+  Actions breakdown:
+
+  Combat stats:
+    - Monsters summoned: 0
+    - Monsters set: 0
+    - Total attacks: 0
+      • Direct attacks: 0
+      • Monster attacks: 0
+    - Damage dealt: 0
+    - Damage taken: 2700
+======================================================================
+
+
+######################################################################
+GAME 3
+######################################################################
+
+======================================================================
+INITIAL STATE - TURN 1
+======================================================================
+Agent LP: 8000
+Bot LP: 8000
+Agent hand: 5 cards
+Bot hand: 5 cards
+
+[Turn 1] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 1
+  Agent LP: 8000 | Monsters: 1
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 3] 🤖 AGENT: SUMMON Koumori Dragon (ATK:1500) in ATK mode
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Celtic Guardian (ATK:1400) → 1400 damage
+   💥 Agent dealt 1400 damage! (Bot LP: 8000 → 6600)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Koumori Dragon (ATK:1500) → 1500 damage
+   💥 Agent dealt 1500 damage! (Bot LP: 6600 → 5100)
+
+======================================================================
+GAME 3 RESULT: 🏆 AGENT WINS
+======================================================================
+Final LP: Agent 8000 vs Bot 5100
+Margin: +2900 LP
+Total steps: 500
+Total turns: 3
+
+======================================================================
+DETAILED STATISTICS
+======================================================================
+
+🤖 AGENT STATISTICS:
+  Actions breakdown:
+    - pass: 487
+    - end_phase: 9
+    - summon_atk: 2
+    - attack_direct: 2
+
+  Combat stats:
+    - Monsters summoned: 2
+    - Monsters set: 0
+    - Total attacks: 2
+      • Direct attacks: 2
+      • Monster attacks: 0
+    - Damage dealt: 2900
+    - Damage taken: 0
+
+👾 BOT STATISTICS:
+  Actions breakdown:
+
+  Combat stats:
+    - Monsters summoned: 0
+    - Monsters set: 0
+    - Total attacks: 0
+      • Direct attacks: 0
+      • Monster attacks: 0
+    - Damage dealt: 0
+    - Damage taken: 2900
+======================================================================
+
+
+######################################################################
+GAME 4
+######################################################################
+
+======================================================================
+INITIAL STATE - TURN 1
+======================================================================
+Agent LP: 8000
+Bot LP: 8000
+Agent hand: 5 cards
+Bot hand: 5 cards
+
+[Turn 1] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 1
+  Agent LP: 8000 | Monsters: 1
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 3] 🤖 AGENT: SUMMON Rogue Doll (ATK:1600) in ATK mode
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Rogue Doll (ATK:1600) → 1600 damage
+   💥 Agent dealt 1600 damage! (Bot LP: 8000 → 6400)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Winged Dragon, Guardian of the Fortress #1 (ATK:1400) → 1400 damage
+   💥 Agent dealt 1400 damage! (Bot LP: 6400 → 5000)
+
+======================================================================
+GAME 4 RESULT: 🏆 AGENT WINS
+======================================================================
+Final LP: Agent 8000 vs Bot 5000
+Margin: +3000 LP
+Total steps: 500
+Total turns: 3
+
+======================================================================
+DETAILED STATISTICS
+======================================================================
+
+🤖 AGENT STATISTICS:
+  Actions breakdown:
+    - pass: 487
+    - end_phase: 9
+    - summon_atk: 2
+    - attack_direct: 2
+
+  Combat stats:
+    - Monsters summoned: 2
+    - Monsters set: 0
+    - Total attacks: 2
+      • Direct attacks: 2
+      • Monster attacks: 0
+    - Damage dealt: 3000
+    - Damage taken: 0
+
+👾 BOT STATISTICS:
+  Actions breakdown:
+
+  Combat stats:
+    - Monsters summoned: 0
+    - Monsters set: 0
+    - Total attacks: 0
+      • Direct attacks: 0
+      • Monster attacks: 0
+    - Damage dealt: 0
+    - Damage taken: 3000
+======================================================================
+
+
+######################################################################
+GAME 5
+######################################################################
+
+======================================================================
+INITIAL STATE - TURN 1
+======================================================================
+Agent LP: 8000
+Bot LP: 8000
+Agent hand: 5 cards
+Bot hand: 5 cards
+
+[Turn 1] 🤖 AGENT: SUMMON Witty Phantom (ATK:1400) in ATK mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 1
+  Agent LP: 8000 | Monsters: 1
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 3] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Witty Phantom (ATK:1400) → 1400 damage
+   💥 Agent dealt 1400 damage! (Bot LP: 8000 → 6600)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Beaver Warrior (ATK:1200) → 1200 damage
+   💥 Agent dealt 1200 damage! (Bot LP: 6600 → 5400)
+
+======================================================================
+GAME 5 RESULT: 🏆 AGENT WINS
+======================================================================
+Final LP: Agent 8000 vs Bot 5400
+Margin: +2600 LP
+Total steps: 500
+Total turns: 3
+
+======================================================================
+DETAILED STATISTICS
+======================================================================
+
+🤖 AGENT STATISTICS:
+  Actions breakdown:
+    - pass: 487
+    - end_phase: 9
+    - summon_atk: 2
+    - attack_direct: 2
+
+  Combat stats:
+    - Monsters summoned: 2
+    - Monsters set: 0
+    - Total attacks: 2
+      • Direct attacks: 2
+      • Monster attacks: 0
+    - Damage dealt: 2600
+    - Damage taken: 0
+
+👾 BOT STATISTICS:
+  Actions breakdown:
+
+  Combat stats:
+    - Monsters summoned: 0
+    - Monsters set: 0
+    - Total attacks: 0
+      • Direct attacks: 0
+      • Monster attacks: 0
+    - Damage dealt: 0
+    - Damage taken: 2600
+======================================================================
+
+
+######################################################################
+OVERALL SUMMARY
+######################################################################
+
+Games played: 5
+Agent wins: 5/5 (100.0%)
+Bot wins: 0/5 (0.0%)
+
+🤖 AGENT TOTALS:
+  - Monsters summoned: 10
+  - Attacks made: 10
+  - Total damage: 13900
+
+👾 BOT TOTALS:
+  - Monsters summoned: 0
+  - Attacks made: 0
+  - Total damage: 0
+
+######################################################################
+

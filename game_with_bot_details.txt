@@ -1,0 +1,460 @@
+======================================================================
+DETAILED GAME ANALYSIS - INCLUDING BOT ACTIONS
+======================================================================
+Loading trained agent...
+✅ Model loaded: models/best_dqn_embeddings.pth
+   Trained winrate: 1.0
+======================================================================
+
+
+######################################################################
+GAME 1
+######################################################################
+
+======================================================================
+INITIAL STATE - TURN 1
+======================================================================
+Agent LP: 8000
+Bot LP: 8000
+Agent hand: 5 cards
+Bot hand: 5 cards
+
+[Turn 1] 🤖 AGENT: SUMMON Koumori Dragon (ATK:1500) in ATK mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 1
+  Agent LP: 8000 | Monsters: 1
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 3] 🤖 AGENT: SUMMON Mystical Elf (ATK:800) in ATK mode
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Koumori Dragon (ATK:1500) → 1500 damage
+   💥 Agent dealt 1500 damage! (Bot LP: 8000 → 6500)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Mystical Elf (ATK:800) → 800 damage
+   💥 Agent dealt 800 damage! (Bot LP: 6500 → 5700)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Mystical Elf (ATK:800) → 800 damage
+   💥 Agent dealt 800 damage! (Bot LP: 5700 → 4900)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Mystical Elf (ATK:800) → 800 damage
+   💥 Agent dealt 800 damage! (Bot LP: 4900 → 4100)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Mystical Elf (ATK:800) → 800 damage
+   💥 Agent dealt 800 damage! (Bot LP: 4100 → 3300)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Mystical Elf (ATK:800) → 800 damage
+   💥 Agent dealt 800 damage! (Bot LP: 3300 → 2500)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Mystical Elf (ATK:800) → 800 damage
+   💥 Agent dealt 800 damage! (Bot LP: 2500 → 1700)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Mystical Elf (ATK:800) → 800 damage
+   💥 Agent dealt 800 damage! (Bot LP: 1700 → 900)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Mystical Elf (ATK:800) → 800 damage
+   💥 Agent dealt 800 damage! (Bot LP: 900 → 100)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Mystical Elf (ATK:800) → 800 damage
+   💥 Agent dealt 100 damage! (Bot LP: 100 → 0)
+
+======================================================================
+GAME 1 RESULT: 🏆 AGENT WINS
+======================================================================
+Final LP: Agent 8000 vs Bot 0
+Margin: +8000 LP
+Total steps: 22
+Total turns: 3
+
+======================================================================
+DETAILED STATISTICS
+======================================================================
+
+🤖 AGENT STATISTICS:
+  Actions breakdown:
+    - attack_direct: 10
+    - end_phase: 9
+    - summon_atk: 2
+    - pass: 1
+
+  Combat stats:
+    - Monsters summoned: 2
+    - Monsters set: 0
+    - Total attacks: 10
+      • Direct attacks: 10
+      • Monster attacks: 0
+    - Damage dealt: 8000
+    - Damage taken: 0
+
+👾 BOT STATISTICS:
+  Actions breakdown:
+
+  Combat stats:
+    - Monsters summoned: 0
+    - Monsters set: 0
+    - Total attacks: 0
+      • Direct attacks: 0
+      • Monster attacks: 0
+    - Damage dealt: 0
+    - Damage taken: 8000
+======================================================================
+
+
+######################################################################
+GAME 2
+######################################################################
+
+======================================================================
+INITIAL STATE - TURN 1
+======================================================================
+Agent LP: 8000
+Bot LP: 8000
+Agent hand: 5 cards
+Bot hand: 5 cards
+
+[Turn 1] 🤖 AGENT: SUMMON Aix Raider (ATK:1700) in ATK mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 1
+  Agent LP: 8000 | Monsters: 1
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 3] 🤖 AGENT: SUMMON Beaver Warrior (ATK:1200) in ATK mode
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Beaver Warrior (ATK:1200) → 1200 damage
+   💥 Agent dealt 1200 damage! (Bot LP: 8000 → 6800)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Aix Raider (ATK:1700) → 1700 damage
+   💥 Agent dealt 1700 damage! (Bot LP: 6800 → 5100)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Aix Raider (ATK:1700) → 1700 damage
+   💥 Agent dealt 1700 damage! (Bot LP: 5100 → 3400)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Beaver Warrior (ATK:1200) → 1200 damage
+   💥 Agent dealt 1200 damage! (Bot LP: 3400 → 2200)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Beaver Warrior (ATK:1200) → 1200 damage
+   💥 Agent dealt 1200 damage! (Bot LP: 2200 → 1000)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Beaver Warrior (ATK:1200) → 1200 damage
+   💥 Agent dealt 1000 damage! (Bot LP: 1000 → 0)
+
+======================================================================
+GAME 2 RESULT: 🏆 AGENT WINS
+======================================================================
+Final LP: Agent 8000 vs Bot 0
+Margin: +8000 LP
+Total steps: 18
+Total turns: 3
+
+======================================================================
+DETAILED STATISTICS
+======================================================================
+
+🤖 AGENT STATISTICS:
+  Actions breakdown:
+    - end_phase: 9
+    - attack_direct: 6
+    - summon_atk: 2
+    - pass: 1
+
+  Combat stats:
+    - Monsters summoned: 2
+    - Monsters set: 0
+    - Total attacks: 6
+      • Direct attacks: 6
+      • Monster attacks: 0
+    - Damage dealt: 8000
+    - Damage taken: 0
+
+👾 BOT STATISTICS:
+  Actions breakdown:
+
+  Combat stats:
+    - Monsters summoned: 0
+    - Monsters set: 0
+    - Total attacks: 0
+      • Direct attacks: 0
+      • Monster attacks: 0
+    - Damage dealt: 0
+    - Damage taken: 8000
+======================================================================
+
+
+######################################################################
+GAME 3
+######################################################################
+
+======================================================================
+INITIAL STATE - TURN 1
+======================================================================
+Agent LP: 8000
+Bot LP: 8000
+Agent hand: 5 cards
+Bot hand: 5 cards
+
+[Turn 1] 🤖 AGENT: SUMMON Koumori Dragon (ATK:1500) in ATK mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 1
+  Agent LP: 8000 | Monsters: 1
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 3] 🤖 AGENT: SUMMON Silver Fang (ATK:1200) in ATK mode
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Koumori Dragon (ATK:1500) → 1500 damage
+   💥 Agent dealt 1500 damage! (Bot LP: 8000 → 6500)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Silver Fang (ATK:1200) → 1200 damage
+   💥 Agent dealt 1200 damage! (Bot LP: 6500 → 5300)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Silver Fang (ATK:1200) → 1200 damage
+   💥 Agent dealt 1200 damage! (Bot LP: 5300 → 4100)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Silver Fang (ATK:1200) → 1200 damage
+   💥 Agent dealt 1200 damage! (Bot LP: 4100 → 2900)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Silver Fang (ATK:1200) → 1200 damage
+   💥 Agent dealt 1200 damage! (Bot LP: 2900 → 1700)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Silver Fang (ATK:1200) → 1200 damage
+   💥 Agent dealt 1200 damage! (Bot LP: 1700 → 500)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Silver Fang (ATK:1200) → 1200 damage
+   💥 Agent dealt 500 damage! (Bot LP: 500 → 0)
+
+======================================================================
+GAME 3 RESULT: 🏆 AGENT WINS
+======================================================================
+Final LP: Agent 8000 vs Bot 0
+Margin: +8000 LP
+Total steps: 20
+Total turns: 3
+
+======================================================================
+DETAILED STATISTICS
+======================================================================
+
+🤖 AGENT STATISTICS:
+  Actions breakdown:
+    - end_phase: 9
+    - attack_direct: 7
+    - pass: 2
+    - summon_atk: 2
+
+  Combat stats:
+    - Monsters summoned: 2
+    - Monsters set: 0
+    - Total attacks: 7
+      • Direct attacks: 7
+      • Monster attacks: 0
+    - Damage dealt: 8000
+    - Damage taken: 0
+
+👾 BOT STATISTICS:
+  Actions breakdown:
+
+  Combat stats:
+    - Monsters summoned: 0
+    - Monsters set: 0
+    - Total attacks: 0
+      • Direct attacks: 0
+      • Monster attacks: 0
+    - Damage dealt: 0
+    - Damage taken: 8000
+======================================================================
+
+
+######################################################################
+GAME 4
+######################################################################
+
+======================================================================
+INITIAL STATE - TURN 1
+======================================================================
+Agent LP: 8000
+Bot LP: 8000
+Agent hand: 5 cards
+Bot hand: 5 cards
+
+[Turn 1] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 1
+  Agent LP: 8000 | Monsters: 1
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 3] 🤖 AGENT: SUMMON Mystical Elf (ATK:800) in ATK mode
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Winged Dragon, Guardian of the Fortress #1 (ATK:1400) → 1400 damage
+   💥 Agent dealt 1400 damage! (Bot LP: 8000 → 6600)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Winged Dragon, Guardian of the Fortress #1 (ATK:1400) → 1400 damage
+   💥 Agent dealt 1400 damage! (Bot LP: 6600 → 5200)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Winged Dragon, Guardian of the Fortress #1 (ATK:1400) → 1400 damage
+   💥 Agent dealt 1400 damage! (Bot LP: 5200 → 3800)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Mystical Elf (ATK:800) → 800 damage
+   💥 Agent dealt 800 damage! (Bot LP: 3800 → 3000)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Mystical Elf (ATK:800) → 800 damage
+   💥 Agent dealt 800 damage! (Bot LP: 3000 → 2200)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Mystical Elf (ATK:800) → 800 damage
+   💥 Agent dealt 800 damage! (Bot LP: 2200 → 1400)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Mystical Elf (ATK:800) → 800 damage
+   💥 Agent dealt 800 damage! (Bot LP: 1400 → 600)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Mystical Elf (ATK:800) → 800 damage
+   💥 Agent dealt 600 damage! (Bot LP: 600 → 0)
+
+======================================================================
+GAME 4 RESULT: 🏆 AGENT WINS
+======================================================================
+Final LP: Agent 8000 vs Bot 0
+Margin: +8000 LP
+Total steps: 21
+Total turns: 3
+
+======================================================================
+DETAILED STATISTICS
+======================================================================
+
+🤖 AGENT STATISTICS:
+  Actions breakdown:
+    - end_phase: 9
+    - attack_direct: 8
+    - summon_atk: 2
+    - pass: 2
+
+  Combat stats:
+    - Monsters summoned: 2
+    - Monsters set: 0
+    - Total attacks: 8
+      • Direct attacks: 8
+      • Monster attacks: 0
+    - Damage dealt: 8000
+    - Damage taken: 0
+
+👾 BOT STATISTICS:
+  Actions breakdown:
+
+  Combat stats:
+    - Monsters summoned: 0
+    - Monsters set: 0
+    - Total attacks: 0
+      • Direct attacks: 0
+      • Monster attacks: 0
+    - Damage dealt: 0
+    - Damage taken: 8000
+======================================================================
+
+
+######################################################################
+GAME 5
+######################################################################
+
+======================================================================
+INITIAL STATE - TURN 1
+======================================================================
+Agent LP: 8000
+Bot LP: 8000
+Agent hand: 5 cards
+Bot hand: 5 cards
+
+[Turn 1] 🤖 AGENT: SUMMON Winged Dragon, Guardian of the Fortress #1 (ATK:1400) in ATK mode
+
+──────────────────────────────────────────────────────────────────────
+END OF TURN 1
+  Agent LP: 8000 | Monsters: 1
+  Bot LP: 8000 | Monsters: 0
+──────────────────────────────────────────────────────────────────────
+
+[Turn 3] 🤖 AGENT: SUMMON Celtic Guardian (ATK:1400) in ATK mode
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Winged Dragon, Guardian of the Fortress #1 (ATK:1400) → 1400 damage
+   💥 Agent dealt 1400 damage! (Bot LP: 8000 → 6600)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Celtic Guardian (ATK:1400) → 1400 damage
+   💥 Agent dealt 1400 damage! (Bot LP: 6600 → 5200)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Celtic Guardian (ATK:1400) → 1400 damage
+   💥 Agent dealt 1400 damage! (Bot LP: 5200 → 3800)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Celtic Guardian (ATK:1400) → 1400 damage
+   💥 Agent dealt 1400 damage! (Bot LP: 3800 → 2400)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Celtic Guardian (ATK:1400) → 1400 damage
+   💥 Agent dealt 1400 damage! (Bot LP: 2400 → 1000)
+
+[Turn 3] 🤖 AGENT: DIRECT ATTACK with Celtic Guardian (ATK:1400) → 1400 damage
+   💥 Agent dealt 1000 damage! (Bot LP: 1000 → 0)
+
+======================================================================
+GAME 5 RESULT: 🏆 AGENT WINS
+======================================================================
+Final LP: Agent 8000 vs Bot 0
+Margin: +8000 LP
+Total steps: 18
+Total turns: 3
+
+======================================================================
+DETAILED STATISTICS
+======================================================================
+
+🤖 AGENT STATISTICS:
+  Actions breakdown:
+    - end_phase: 9
+    - attack_direct: 6
+    - summon_atk: 2
+    - pass: 1
+
+  Combat stats:
+    - Monsters summoned: 2
+    - Monsters set: 0
+    - Total attacks: 6
+      • Direct attacks: 6
+      • Monster attacks: 0
+    - Damage dealt: 8000
+    - Damage taken: 0
+
+👾 BOT STATISTICS:
+  Actions breakdown:
+
+  Combat stats:
+    - Monsters summoned: 0
+    - Monsters set: 0
+    - Total attacks: 0
+      • Direct attacks: 0
+      • Monster attacks: 0
+    - Damage dealt: 0
+    - Damage taken: 8000
+======================================================================
+
+
+######################################################################
+OVERALL SUMMARY
+######################################################################
+
+Games played: 5
+Agent wins: 5/5 (100.0%)
+Bot wins: 0/5 (0.0%)
+
+🤖 AGENT TOTALS:
+  - Monsters summoned: 10
+  - Attacks made: 37
+  - Total damage: 40000
+
+👾 BOT TOTALS:
+  - Monsters summoned: 0
+  - Attacks made: 0
+  - Total damage: 0
+
+######################################################################
+
